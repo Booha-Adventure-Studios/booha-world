@@ -249,6 +249,10 @@
       .tile-en { font-size: 12px; }
       .gate { bottom: 44px; }
       .sound-toggle { top: 14px; right: 14px; }
+      /* the cinematic pull-back on phones: get the stage ready as its own layer while the gate is up,
+         so the zoom runs smoothly from the first frame; the tiles develop from the dark without blur */
+      .gated .stage, .entering .stage { will-change: transform; }
+      .gated .tile { filter: brightness(0); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -492,15 +496,20 @@
     stage.inert = true;
     stage.setAttribute('aria-hidden', 'true');
     enterBtn.focus();
+    // phones: load the music while the gate is up, so pressing Enter doesn't stall the zoom
+    const isPhone = window.matchMedia('(max-width: 640px)').matches;
+    if (isPhone) { audio.preload = 'auto'; audio.load(); }
     enterBtn.addEventListener('click', () => {
       stage.inert = false;
       stage.removeAttribute('aria-hidden');
       markEntered();
       ensureCtx(); // warm the WebAudio context on this same gesture, so the first tile click has zero latency
-      startBGM();
+      if (!isPhone) startBGM();
       // the camera pulls back: the greeter shrinks into place, the title settles, the tiles develop
       root.classList.add('entering');
       root.classList.remove('gated');
+      // phones: the zoom gets a clean start, and the music follows a moment later
+      if (isPhone) setTimeout(startBGM, 200);
       setTimeout(glowSequence, 4200);
       setTimeout(() => { root.classList.remove('entering'); }, 6500);
     }, { once: true });
