@@ -57,8 +57,13 @@
 
   <!-- First visit in this browser session: start zoomed in on the greeter, behind the Enter gate -->
   <script>
-    try { if (sessionStorage.getItem('boohaWorldEntered') !== '1') document.documentElement.classList.add('gated'); }
-    catch (e) { document.documentElement.classList.add('gated'); }
+    // The gate shows on every fresh arrival and every reload. It is skipped only when the visitor
+    // has already entered this session AND is coming back from another Booha World page.
+    try {
+      var ref = document.referrer ? new URL(document.referrer) : null;
+      var fromInside = !!ref && ref.origin === location.origin && ref.pathname !== location.pathname;
+      if (!(fromInside && sessionStorage.getItem('boohaWorldEntered') === '1')) document.documentElement.classList.add('gated');
+    } catch (e) { document.documentElement.classList.add('gated'); }
   </script>
 
   <style>
@@ -92,9 +97,6 @@
       background-attachment: fixed;
     }
     .gated body { overflow: hidden; }
-
-    /* ── EMBERS CANVAS ── */
-    #orb-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 
     /* ── STAGE: everything the camera sees ── */
     .stage {
@@ -256,8 +258,6 @@
 </head>
 <body>
 
-<canvas id="orb-canvas"></canvas>
-
 <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-label">
   <p id="gate-label" class="gate-label">Booha World</p>
   <button id="welcome-enter-btn" class="welcome-enter" type="button">Enter <span aria-hidden="true">♪</span></button>
@@ -316,123 +316,6 @@
 <audio id="bg-audio" src="assets/audio/booha-world-index.mp3" preload="none"></audio>
 
 <script>
-  // ── FLOATING ORBS ──
-  const canvas = document.getElementById('orb-canvas');
-  const ctx = canvas.getContext('2d');
-
-  const COLORS = [
-    'rgba(255, 206, 130, VAL)',   // warm gold
-    'rgba(224, 150, 70, VAL)',    // ember
-    'rgba(255, 228, 180, VAL)',   // pale flame
-    'rgba(196, 110, 58, VAL)',    // deep ember
-  ];
-
-  let orbs = [];
-  let W, H;
-
-  function resize() {
-    W = canvas.width = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-  }
-
-  function randomBetween(a, b) {
-    return a + Math.random() * (b - a);
-  }
-
-  function createOrb(yOverride) {
-    const r = randomBetween(2, 5.5);
-    const color = COLORS[Math.floor(Math.random() * COLORS.length)];
-    return {
-      x: randomBetween(0, W),
-      y: yOverride !== undefined ? yOverride : randomBetween(0, H),
-      r,
-      baseR: r,
-      color,
-      speed: randomBetween(0.18, 0.55),
-      drift: randomBetween(-0.18, 0.18),
-      pulse: randomBetween(0, Math.PI * 2),
-      pulseSpeed: randomBetween(0.008, 0.022),
-      opacity: randomBetween(0.22, 0.5),
-      flickerSeed: randomBetween(0, 1000),
-      sparkBoost: 1,
-      sparkTimer: Math.floor(randomBetween(180, 480)),
-    };
-  }
-
-  function initOrbs() {
-    orbs = [];
-    const count = Math.floor((W * H) / 20000);
-    for (let i = 0; i < count; i++) {
-      orbs.push(createOrb());
-    }
-  }
-
-  function drawOrb(o) {
-    const pulse = Math.sin(o.pulse) * 0.4 + 1;
-    const r = o.baseR * pulse * o.sparkBoost;
-
-    // embers cool as they rise: dim toward the top of the screen
-    const riseFade = Math.min(1, 0.25 + (o.y / H) * 0.85);
-    // gentle organic flicker on top of the steady pulse
-    const flicker = 0.82 + Math.sin(o.pulse * 3.3 + o.flickerSeed) * 0.12 + (Math.random() - 0.5) * 0.12;
-    const eff = Math.max(0, Math.min(1, o.opacity * riseFade * flicker * o.sparkBoost));
-
-    const colorStr = o.color.replace('VAL', eff);
-    const glowStr = o.color.replace('VAL', eff * 0.35);
-
-    const grad = ctx.createRadialGradient(o.x, o.y, 0, o.x, o.y, r * 2.5);
-    grad.addColorStop(0, colorStr);
-    grad.addColorStop(0.5, glowStr);
-    grad.addColorStop(1, 'rgba(0,0,0,0)');
-
-    ctx.beginPath();
-    ctx.arc(o.x, o.y, r * 2.5, 0, Math.PI * 2);
-    ctx.fillStyle = grad;
-    ctx.fill();
-  }
-
-  function tick() {
-    ctx.clearRect(0, 0, W, H);
-
-    for (let i = 0; i < orbs.length; i++) {
-      const o = orbs[i];
-      o.y -= o.speed;
-      o.x += o.drift;
-      o.pulse += o.pulseSpeed;
-
-      // occasional bigger "spark pop", then decay back to normal size
-      if (o.sparkBoost > 1) {
-        o.sparkBoost = Math.max(1, o.sparkBoost - 0.03);
-      }
-      o.sparkTimer--;
-      if (o.sparkTimer <= 0) {
-        o.sparkBoost = randomBetween(1.6, 2.2);
-        o.sparkTimer = Math.floor(randomBetween(240, 600));
-      }
-
-      // wrap around
-      if (o.y < -20) {
-        orbs[i] = createOrb(H + 20);
-      }
-      if (o.x < -20) o.x = W + 20;
-      if (o.x > W + 20) o.x = -20;
-
-      drawOrb(o);
-    }
-
-    if (!reduceMotion.matches) requestAnimationFrame(tick);
-  }
-
-  // Reduced motion: draw the orbs once and keep them still
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  resize();
-  initOrbs();
-  tick();
-  window.addEventListener('resize', () => { resize(); initOrbs(); if (reduceMotion.matches) tick(); });
-  if (reduceMotion.addEventListener) {
-    reduceMotion.addEventListener('change', (e) => { if (!e.matches) tick(); });
-  }
-
   // ── AUDIO: background music, gated behind the Enter gate (see bottom of script) ──
   const audio = document.getElementById('bg-audio');
   audio.volume = 0.55;
@@ -570,11 +453,10 @@
     });
   }
 
-  if (hasEnteredBefore() || !root.classList.contains('gated')) {
-    // returning to the menu from another page within this browser session —
-    // no gate and no zoom; try a quiet autoplay, and leave the sound toggle as a
-    // manual fallback since the browser may block audio without a fresh gesture
-    root.classList.remove('gated');
+  if (!root.classList.contains('gated')) {
+    // back on the menu from another Booha World page: no gate and no zoom; try a quiet
+    // autoplay, and leave the sound toggle as a manual fallback since the browser may
+    // block audio without a fresh gesture
     window.addEventListener('load', () => {
       setTimeout(startBGM, 400);
     });
