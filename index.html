@@ -154,9 +154,6 @@
     .entering .tile:nth-child(7) { transition-delay: 2.4s; }
     .entering .tile:nth-child(8) { transition-delay: 3.6s; }
     .entering .tile:nth-child(9) { transition-delay: 2.7s; }
-    /* one bulb flickers once, then the room is still */
-    .entering .tile-tour .tile-img { animation: flick 1.1s steps(1) 4.6s 1; }
-    @keyframes flick { 0% { opacity: 1; } 12% { opacity: .25; } 20% { opacity: 1; } 34% { opacity: .5; } 42% { opacity: 1; } }
 
     .tile-img {
       display: block; aspect-ratio: 1 / 1; overflow: hidden; margin-bottom: 9px; background: #1c1714;
@@ -169,6 +166,12 @@
       transform: translateY(-3px);
       box-shadow: 0 24px 40px -18px rgba(0,0,0,.9), 0 0 0 1px color-mix(in srgb, var(--accent) 60%, transparent), 0 0 34px color-mix(in srgb, var(--accent) 25%, transparent);
     }
+    /* after the zoom, the tiles answer back in their own colours, out of order, then settle */
+    .glow-run .tile-img { transition: box-shadow .7s ease, transform .35s ease; }
+    .tile.glow .tile-img {
+      box-shadow: 0 24px 40px -18px rgba(0,0,0,.9), 0 0 0 1px color-mix(in srgb, var(--accent) 80%, transparent), 0 0 30px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 70px color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+    .tile.glow img { filter: brightness(1.02); }
     .tile:hover img, .tile:focus-visible img { filter: brightness(1.02); transform: scale(1.03); }
     .tile:focus-visible { outline: none; }
 
@@ -252,7 +255,6 @@
       .stage, .gated .stage { transition: none; transform: none; }
       .gated .tile { filter: none; }
       .entering .tile, .entering .late { transition: opacity .5s ease; transition-delay: 0s; }
-      .entering .tile-tour .tile-img { animation: none; }
     }
   </style>
 </head>
@@ -453,6 +455,30 @@
     });
   }
 
+  // ── AFTER THE ZOOM: a short, uneven run of tile glows, then stillness ──
+  function glowSequence() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const tiles = [...document.querySelectorAll('.tile')];
+    for (let i = tiles.length - 1; i > 0; i--) { // shuffle
+      const j = Math.floor(Math.random() * (i + 1));
+      [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+    }
+    const order = tiles.slice();
+    for (let k = 0; k < 3; k++) { // a few tiles answer twice, never back to back
+      let pick;
+      do { pick = tiles[Math.floor(Math.random() * tiles.length)]; } while (pick === order[order.length - 1]);
+      order.push(pick);
+    }
+    root.classList.add('glow-run');
+    let t = 0;
+    order.forEach((tile) => {
+      setTimeout(() => tile.classList.add('glow'), t);
+      setTimeout(() => tile.classList.remove('glow'), t + 650);
+      t += 220 + Math.random() * 320;
+    });
+    setTimeout(() => root.classList.remove('glow-run'), t + 1500);
+  }
+
   if (!root.classList.contains('gated')) {
     // back on the menu from another Booha World page: no gate and no zoom; try a quiet
     // autoplay, and leave the sound toggle as a manual fallback since the browser may
@@ -474,6 +500,7 @@
       // the camera pulls back: the greeter shrinks into place, the title settles, the tiles develop
       root.classList.add('entering');
       root.classList.remove('gated');
+      setTimeout(glowSequence, 4200);
       setTimeout(() => { root.classList.remove('entering'); }, 6500);
     }, { once: true });
   }
