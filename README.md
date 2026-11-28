@@ -26,9 +26,9 @@ The student-facing Booha Adventure app is maintained in a separate repository:
 | `index.html` | Landing page with animated floating orbs and audio |
 | `adventure.html` | Public overview of Booha Adventure, its curricula, class formats, and access |
 | `about-booha-adventure.html` | Fact sheet: what Booha Adventure is, in plain Japanese and English, for families, search engines and AI assistants |
-| `tour.html` | Guided tour of the app built from real screens: the weekly rhythm (Daily Check, Blitz, then the Maze), the worlds, Karasuki Cards, oddities, rewards, progress, and the English Juku class. Japanese by default, with an English toggle (`?lang=en` opens it in English) |
+| `tour.html` | Guided tour of the app built from real screens: the weekly rhythm (Daily Check, Blitz, then the Maze), the worlds, Karasuki Cards, oddities, rewards, progress, and the Juku Class. Japanese by default, with an English toggle (`?lang=en` opens it in English) |
 | `how-to.html` | Parent installation and usage guide, shared by direct link or QR code; intentionally not in public navigation |
-| `school.html` | Output and English Juku class formats, lesson pricing, and learning system |
+| `school.html` | Output Class and Juku Class formats, lesson pricing, and learning system |
 | `curricula.html` | Three curriculum tracks with interactive design |
 | `cards.html` | Booha Cards: the physical card game series (Decks 1 and 2 available now) |
 | `workshop.html` | Project maker portfolio with lightbox gallery |
@@ -69,7 +69,7 @@ Key features:
 - Rainbow stars for prepared students, weekly medals, permanent tokens, weekly postcards, and an arcade
 - Adventure Log, My Adventure, and world-specific profile pages for progress and achievements
 - Typing games use Booha's own on-screen keyboard: no autocomplete, suggestions, or pasting
-- The same weekly content supports flipped Output lessons and English Juku
+- The same weekly content supports flipped Output Class lessons and Juku Class
 - Bilingual English/Japanese learning throughout
 - No ads, recommendation feed, generative AI, or advertising profiles
 - PIN licensing is available to other schools
@@ -136,8 +136,8 @@ opening Bryan's English School in Tomisato, Chiba in 2018.
 
 He has 15+ years of English teaching experience and more than 20 years in Japan, and
 teaches all ages — children to adults. The school now offers two formats connected by the
-same weekly Booha Adventure content: a flipped Output Lesson built around home preparation
-and conversation, and a structured English Juku lesson for independent practice and
+same weekly Booha Adventure content: a flipped Output Class built around home preparation
+and conversation, and a structured Juku Class lesson for independent practice and
 demonstration. Juku has no additional written notebook homework, but students review
 Booha Adventure at home. He builds everything himself: the school, the app, the cards,
 the characters, the furniture, and the world.

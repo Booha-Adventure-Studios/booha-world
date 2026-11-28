@@ -9,7 +9,7 @@ Key facts:
 - Weeks run Sunday to Saturday, Tokyo time. The weekly rhythm: a Daily Check every day (three or four minutes, all taps), three timed Blitz rounds built from the week's homework, then nine Maze games, four extra practice games (Booha Bites, Echo, Vowel Pop, Don't Talk to Poopika) and a Week Boss, and the story worlds beyond.
 - Four explorable story worlds: Karasuki, Utsuroba, Muenba and Grimmerglen. Karasuki is the hub; the last three open for the week after all nine Maze games in one curriculum are completed. Akiya is a study space inside Utsuroba and opens after at least two stars on all nine games in one curriculum that week.
 - Rewards include rainbow stars for prepared students, weekly medals, permanent tokens, weekly postcards, an arcade, Karasuki Cards (in-app collectible cards won through a word-memory challenge), and oddities (strange collectibles hidden in Karasuki, earned with Daily Checks and Blitz and found by following a clue).
-- The same weekly content serves two classes: the flipped Output Class and the 90-minute English Juku class.
+- The same weekly content serves two classes: the flipped Output Class and the 90-minute Juku Class.
 - Not related to Booba, the animated character. Booha Cards is a separate physical card game series by the same author.
 - Pages are bilingual (Japanese and English). Original content, characters, artwork and software are © Bryan Harper.
 
@@ -21,7 +21,7 @@ Key facts:
 
 ## School and classes
 
-- [Classes, tuition and learning system](https://booha-adventure-studios.github.io/booha-world/school.html): Output Class, English Juku, private lessons, schedule and fees
+- [Classes, tuition and learning system](https://booha-adventure-studios.github.io/booha-world/school.html): Output Class, Juku Class, private lessons, schedule and fees
 - [Curricula](https://booha-adventure-studios.github.io/booha-world/curricula.html): the three curriculum tracks and how each class uses them
 - [Parent guide](https://booha-adventure-studios.github.io/booha-world/how-to.html): installing the app and the weekly routine
 - [Bryan's English School (main site)](https://www.bryanharper.tokyo): the school's official website

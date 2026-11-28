@@ -485,6 +485,7 @@
     // block audio without a fresh gesture
     window.addEventListener('load', () => {
       setTimeout(startBGM, 400);
+      setTimeout(glowSequence, 700); // no zoom on the way back in, but the tiles still answer
     });
   } else {
     // While the gate is up, the world behind it is out of reach for keyboards and screen readers
@@ -504,6 +505,12 @@
       setTimeout(() => { root.classList.remove('entering'); }, 6500);
     }, { once: true });
   }
+
+  // Browser Back can restore this page from memory without re-running the script above;
+  // play the glows then too, so coming home always feels the same
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted && !root.classList.contains('gated')) setTimeout(glowSequence, 400);
+  });
 
   soundToggle.addEventListener('click', () => {
     if (audio.paused) {
