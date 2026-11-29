@@ -91,7 +91,7 @@
         "itemOffered": {
           "@type": "Course",
           "name": "Juku Class — Booha Juku",
-          "description": "A 90-minute Saturday class using the same weekly Booha Adventure content. Students review at home, then try the week's English on their own on a device and see how well they did and what to work on next; it helps with tests like EIKEN. A teacher-approved weekly report appears in the student's profile, and students can take practice runs on past weeks outside class. Pre-Boo meets at 17:00 and Boo-riculum at 19:00. A free trial lesson is available, with a parent watching."
+          "description": "A 90-minute Saturday class using the same weekly Booha Adventure content. Students review at home, then try the week's English on their own on a device and see how well they did and what to work on next; it helps with tests like EIKEN. A teacher-approved weekly report appears in the student's profile, and students can take practice runs on past weeks outside class. Pre-Boo meets at 17:00 and Boo-riculum at 19:00. The first eight lessons are a half-price trial period."
         }
       },
       {
@@ -108,6 +108,17 @@
         "price": "7500",
         "priceCurrency": "JPY",
         "description": "An eight-lesson Output Class trial for ¥7,500, half the normal two-month price. Trial absences cannot be made up.",
+        "eligibleQuantity": {
+          "@type": "QuantitativeValue",
+          "value": 8
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Juku Class Trial Period — 英語塾クラス お試し期間",
+        "price": "13000",
+        "priceCurrency": "JPY",
+        "description": "An eight-lesson Juku Class trial for ¥13,000, half the normal two-month price. Trial absences cannot be made up; students can practise in the app any time.",
         "eligibleQuantity": {
           "@type": "QuantitativeValue",
           "value": 8
@@ -738,7 +749,7 @@ body::before {
         <div class="lang-jp">
           <p><strong>アウトプットクラス</strong>は反転型レッスンです。自宅でその週の単語・文・質問を確認し、教室では話す・質問する・反応することを中心に進めます。暗記ではなく、授業前に英語を「見たことがある」状態にすることが準備です。</p>
           <p><strong>英語塾クラス（Booha Juku）</strong>は、家でBooha Adventureを復習してきた生徒が、その週の英語をデバイスで自分の力で試すクラスです。どれだけできたか、次に何に取り組めばいいかが分かり、英検などのテストにも役立ちます。追加のノート宿題はありません。ゲームは英語塾の結果に影響しません。先生が音読と自由回答を確認して承認すると、週ごとのレポートがプロフィールに表示されます。</p>
-          <p><strong>アウトプットクラスのトライアル前に面談が必要です。英語塾クラスには、保護者の方に見学していただく無料体験レッスンがあります。英語塾クラスの振替レッスンはありません。</strong></p>
+          <p><strong>どちらのクラスも、ご入会前に面談が必要です。ご入会後の最初の8回は、通常2ヶ月分の半額のお試し期間です。振替レッスンはありません。</strong></p>
           <ul class="price-list">
             <li><span class="pl-label">アウトプットクラス / 50分・月4回・全年齢</span><span class="pl-price">月 ¥7,500</span></li>
             <li><span class="pl-label">英語塾クラス / 90分・土17:00 Pre-Boo / 土19:00 Boo-riculum</span><span class="pl-price">月 ¥13,000</span></li>
@@ -749,7 +760,7 @@ body::before {
         <div class="lang-en" style="display:none">
           <p><strong>The Output Class</strong> is flipped. Students preview the week's vocabulary, sentences, and questions at home, then use class time to speak, ask, answer, and react. Preparation means making the English familiar, not memorizing it.</p>
           <p><strong>Juku Class (Booha Juku)</strong> is for students who have reviewed Booha Adventure at home. In class they try the week's English on their own on a device and see how well they did and what to work on next. It is built with tests like EIKEN in mind. There is no additional written notebook homework, and games never affect a Juku result. Once the teacher has reviewed oral reading and open answers and approved it, a weekly report appears in the student's profile.</p>
-          <p><strong>A meeting is required before an Output Class trial. Juku Class offers a free trial lesson, with a parent watching. Juku Class has no makeup lessons.</strong></p>
+          <p><strong>A meeting is required before joining either class. The first eight lessons after joining are a trial period at half the normal two-month price. There are no makeup lessons.</strong></p>
           <ul class="price-list">
             <li><span class="pl-label">Output Class / 50 min, 4 lessons per month, all ages</span><span class="pl-price">¥7,500 / month</span></li>
             <li><span class="pl-label">Juku Class / 90 min, Sat 17:00 Pre-Boo / Sat 19:00 Boo-riculum</span><span class="pl-price">¥13,000 / month</span></li>
@@ -849,7 +860,7 @@ body::before {
           <h3>英語塾クラス</h3>
           <p>家で学んだその週の英語を、教室でデバイスを使って自分の力で試します。ディクテーション、音読、文作り、語彙、読解、翻訳、スペリングに取り組み、Boo-riculumでは短いライティングもあります。先生が端末ごとにチェックインし、テスト中は正解・不正解を表示しません。待ち時間や休けいには、おばけのミニゲームで遊べます（イヤホンを持ってきてください）。最後にブーハーと一緒に自動チェックの結果が出て、どれだけできたか、次に何に取り組めばいいかが分かります。先生が音読と自由回答を確認して承認すると、週ごとのレポートがプロフィールに表示されます（先生と音読をした週のみ）。ゲームは英語塾の結果に影響しません。</p>
           <p>土曜日17:00はPre-Boo（英検5〜4級の基礎）、19:00はBoo-riculum（英検3〜準2級のコミュニケーション）です。追加のノート宿題はありませんが、授業前にBooha Adventureを復習します。デイリーチェックは、授業で自分の力を試す前の簡単な復習になります。</p>
-          <p>授業以外の時間には、過去の週からランダムに選ばれる練習テスト（15分・30分・45分）にいつでも取り組めます。練習の結果はその端末だけに残ります。英検などのテストにも役立つ練習です。保護者の方に見学していただく無料体験レッスンがあります。</p>
+          <p>授業以外の時間には、過去の週からランダムに選ばれる練習テスト（15分・30分・45分）にいつでも取り組めます。練習の結果はその端末だけに残ります。英検などのテストにも役立つ練習です。欠席時の振替はありませんが、アプリでいつでも練習できます。保護者の方は授業に同席できませんが、毎週のレポートで様子をご覧いただけます。最初の8回は半額のお試し期間です。</p>
         </div>
         <div class="lang-en" style="display:none">
           <p><strong>Daily Check-ins</strong> are a short preparation routine for every student. They take three or four minutes, all taps and no typing: five words, five sentences and five questions from the current curriculum, each with audio, then a five-question quiz. The check opens before the first adventure each day. On a busy day students can choose Skip; a small reminder then stays on the Maze and game screens until the check is done, without locking anything. Students can retake a check-in to practise; their profile records their first attempt and best result.</p>
@@ -859,7 +870,7 @@ body::before {
           <h3>Juku Class</h3>
           <p>Students try the week's English, already studied at home, on their own on a device in class. Juku Class includes dictation, oral reading, sentence building, vocabulary, comprehension, translation, and spelling; Boo-riculum Juku also includes short writing. The teacher checks in each device, and no right or wrong feedback appears during the test. Ghost mini games fill the waits and the break (bring earbuds). At the end, Booha reveals the automatic results, so students see how well they did and what to work on next. Once the teacher has reviewed oral reading and open answers and approved it, a weekly report appears in the student's profile (only for weeks the student read aloud with the teacher). Games never affect a Juku result.</p>
           <p>Pre-Boo meets Saturday at 17:00 (EIKEN 5–4 foundation); Boo-riculum meets Saturday at 19:00 (EIKEN 3–Pre-2 communication). There is no additional written notebook homework, but students review Booha Adventure at home before class. Daily Check-ins offer a simple review before students test themselves in class.</p>
-          <p>Outside class, students can take a practice run on a random past week any time (15, 30 or 45 minutes). Practice results stay on that device. It is good practice for tests like EIKEN too. A free trial lesson is available, with a parent watching.</p>
+          <p>Outside class, students can take a practice run on a random past week any time (15, 30 or 45 minutes). Practice results stay on that device. It is good practice for tests like EIKEN too. There are no makeup lessons, but students can practise in the app any time. Parents can't sit in on class, but they can follow each week in the report. The first eight lessons are a half-price trial period.</p>
         </div>
       </div></div></div>
     </div>
@@ -903,19 +914,21 @@ body::before {
         <div class="acc-stripe"></div>
         <div class="acc-label">
           <div class="acc-tag" data-en="06 — Trial" data-jp="06 — 体験">06 — 体験</div>
-          <div class="acc-title" data-en="Output Class: Eight-Lesson Trial" data-jp="アウトプットクラス：8回トライアル">アウトプットクラス：8回トライアル</div>
+          <div class="acc-title" data-en="Eight-Lesson Trial" data-jp="8回トライアル">8回トライアル</div>
           <div class="acc-sub" data-en="Eight lessons for half the normal two-month price." data-jp="通常2ヶ月分の半額で、8回受講できます。">通常2ヶ月分の半額で、8回受講できます。</div>
         </div>
         <div class="acc-icon" aria-hidden="true">+</div>
       </button>
       <div class="acc-panel"><div class="acc-panel-inner"><div class="panel-body">
         <div class="lang-jp">
-          <p>相性を確かめるため、アウトプットクラスは<strong>8回 ¥7,500</strong>のトライアルから始まります。通常2ヶ月分の半額です。</p>
-          <div class="callout">トライアル中も家で準備して、話す姿勢で来てください。<strong>トライアル欠席分の振替はありません。</strong></div>
+          <p>相性を確かめるため、どちらのクラスもご入会後の最初の8回はトライアルです。通常2ヶ月分の半額で、<strong>アウトプットクラスは8回 ¥7,500、英語塾クラスは8回 ¥13,000</strong>です。</p>
+          <p>トライアル中に合わないと思われた場合は、退会後に予定されているレッスン分を返金します。</p>
+          <div class="callout">トライアル中も家で準備して来てください。<strong>欠席やキャンセルしたレッスンの振替・返金はありません。</strong>英語塾クラスの生徒は、アプリでいつでも練習できます。</div>
         </div>
         <div class="lang-en" style="display:none">
-          <p>The Output Class begins with an <strong>eight-lesson trial for ¥7,500</strong>—half the normal two-month price—so students can see whether the class is a good match.</p>
-          <div class="callout">Students still prepare at home and arrive ready to speak. <strong>Trial absences cannot be made up.</strong></div>
+          <p>Both classes begin with an eight-lesson trial after joining, at half the normal two-month price, so students can see whether the class is a good match: <strong>¥7,500 for the Output Class and ¥13,000 for the Juku Class.</strong></p>
+          <p>If it isn't a match, lessons scheduled after leaving are refunded.</p>
+          <div class="callout">Students still prepare at home during the trial. <strong>Missed or cancelled lessons are not made up or refunded.</strong> Juku Class students can practise in the app any time.</div>
         </div>
       </div></div></div>
     </div>
