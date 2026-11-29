@@ -137,9 +137,9 @@ opening Bryan's English School in Tomisato, Chiba in 2018.
 He has 15+ years of English teaching experience and more than 20 years in Japan, and
 teaches all ages — children to adults. The school now offers two formats connected by the
 same weekly Booha Adventure content: a flipped Output Class built around home preparation
-and conversation, and a structured Juku Class lesson for independent practice and
-demonstration. Juku has no additional written notebook homework, but students review
-Booha Adventure at home. He builds everything himself: the school, the app, the cards,
+and conversation, and a Saturday Juku Class where students try the week's English on
+their own and see what to work on next. Juku has no additional written notebook
+homework, but students review Booha Adventure at home. He builds everything himself: the school, the app, the cards,
 the characters, the furniture, and the world.
 
 → [Full profile](https://booha-adventure-studios.github.io/booha-world/bryan.html)
