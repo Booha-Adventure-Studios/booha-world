@@ -154,6 +154,7 @@
     .entering .tile:nth-child(7) { transition-delay: 2.4s; }
     .entering .tile:nth-child(8) { transition-delay: 3.6s; }
     .entering .tile:nth-child(9) { transition-delay: 2.7s; }
+    .entering .tile:nth-child(10) { transition-delay: 3.1s; }
 
     .tile-img {
       display: block; aspect-ratio: 1 / 1; overflow: hidden; margin-bottom: 9px; background: #1c1714;
@@ -188,6 +189,7 @@
     .tile-tour      { --accent: #f0a94a; }
     .tile-howto     { --accent: #f5b83d; }
     .tile-bryan     { --accent: #8fa8c4; }
+    .tile-farm      { --accent: #4f9a6a; }
 
     /* Click feedback, timed with the tile's sound */
     .tile.tile-pulse .tile-img { animation: tilePulse 0.4s ease; }
@@ -314,6 +316,10 @@
       <span class="tile-img"><img src="assets/img/bryan-sketch.webp" width="600" height="600" alt="" /></span>
       <span class="tile-jp" lang="en">Bryan Harper</span><span class="tile-en" lang="en">About</span>
     </a>
+    <a class="tile tile-farm" href="morishita-farm.html" data-sound="farm">
+      <span class="tile-img"><img src="assets/farm/farm-tile.webp" width="600" height="600" alt="" /></span>
+      <span class="tile-jp">森下<wbr>ファーム</span><span class="tile-en" lang="en">Morishita Farm</span>
+    </a>
   </nav>
 
   <p class="foot late"><span>Booha World · Bryan Harper</span><a href="https://www.bryanharper.tokyo">ブライアン英会話教室 →</a></p>
@@ -412,6 +418,11 @@
     },
     bryan: () => { // quiet, warm single tone, gentle upward slide
       tone(330, { type: 'sine', dur: 0.32, gain: 0.12, slideTo: 349 });
+    },
+    farm: () => { // soft open-air chime, gently falling
+      tone(784, { type: 'sine', dur: 0.4, gain: 0.08 });
+      tone(659, { type: 'sine', dur: 0.4, gain: 0.08, delay: 0.12 });
+      tone(523, { type: 'sine', dur: 0.5, gain: 0.09, delay: 0.24 });
     },
   };
 

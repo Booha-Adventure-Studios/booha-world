@@ -31,6 +31,7 @@ Key facts:
 - [About Bryan Harper](https://booha-adventure-studios.github.io/booha-world/bryan.html): teacher, developer and maker
 - [Karasuki Zukan](https://booha-adventure-studios.github.io/booha-world/zukan.html): illustrated field guide to the characters of Karasuki
 - [Booha Cards](https://booha-adventure-studios.github.io/booha-world/cards.html): physical English reading and pronunciation card games
+- [Morishita Farm (森下ファーム)](https://booha-adventure-studios.github.io/booha-world/morishita-farm.html): a lily farm in Tomisato, Chiba; Christmas arrangements, opening to visitors later
 - [Bryan's Workshop](https://booha-adventure-studios.github.io/booha-world/workshop.html): handmade woodworking and craft projects
 
 ## Optional

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>森下ファーム｜千葉県富里市のユリ農園｜Morishita Farm</title>
+<meta name="description" content="森下ファームは千葉県富里市のユリ農園です。農園のユリで作るクリスマスアレンジメント（3,000円）のご予約を受け付けています。一般公開に向けて準備中です。">
+<link rel="canonical" href="https://booha-adventure-studios.github.io/booha-world/morishita-farm.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Booha World">
+<meta property="og:title" content="森下ファーム｜Morishita Farm">
+<meta property="og:description" content="千葉県富里市のユリ農園。農園のユリで作るクリスマスアレンジメント、ご予約受付中。">
+<meta property="og:url" content="https://booha-adventure-studios.github.io/booha-world/morishita-farm.html">
+<meta property="og:image" content="https://booha-adventure-studios.github.io/booha-world/assets/og/morishita-farm.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f4d33">
+<link rel="icon" type="image/webp" href="assets/farm/logo-circle-green.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "森下ファーム",
+  "alternateName": "Morishita Farm",
+  "description": "千葉県富里市のユリ農園",
+  "url": "https://booha-adventure-studios.github.io/booha-world/morishita-farm.html",
+  "logo": "https://booha-adventure-studios.github.io/booha-world/assets/farm/logo-circle-green.webp",
+  "image": "https://booha-adventure-studios.github.io/booha-world/assets/og/morishita-farm.jpg",
+  "address": { "@type": "PostalAddress", "addressLocality": "富里市", "addressRegion": "千葉県", "addressCountry": "JP" }
+}
+</script>
+<style>
+  :root {
+    --green: #1f4d33;
+    --green-deep: #163a26;
+    --green-soft: #e6ede4;
+    --cream: #f7f4ec;
+    --white: #fffdf8;
+    --wood: #8b5e3c;
+    --wood-dark: #5e3d26;
+    --ink: #2a2f2a;
+    --ink-dim: #6a6f66;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: 'Noto Sans JP', system-ui, sans-serif; font-size: 16px; line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--green); }
+  .en { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.08em; line-height: 1.5; color: var(--ink-dim); margin-top: 4px; }
+
+  /* ── wood rail: a plank of rustic wood used as a divider ── */
+  .wood {
+    height: 14px;
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,.0) 0 38px, rgba(0,0,0,.07) 38px 40px, rgba(0,0,0,0) 40px 97px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 2px, rgba(0,0,0,.05) 2px 3px, rgba(0,0,0,0) 3px 6px),
+      linear-gradient(180deg, #9a6a45, var(--wood) 45%, var(--wood-dark));
+    box-shadow: 0 2px 0 rgba(0,0,0,.08);
+  }
+
+  /* ── top bar ── */
+  .topbar {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 3;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 20px; font-size: 13px;
+  }
+  .topbar a { color: rgba(255,255,255,.85); text-decoration: none; letter-spacing: .04em; }
+  .topbar a:hover { color: #fff; }
+
+  /* ── hero ── */
+  .hero {
+    position: relative; min-height: min(88vh, 760px);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; color: #fff; overflow: hidden; padding: 90px 22px 70px;
+  }
+  .hero-bg { position: absolute; inset: 0; z-index: 0; }
+  .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(180deg, rgba(14,40,26,.55) 0%, rgba(18,52,34,.45) 45%, rgba(14,40,26,.78) 100%);
+  }
+  .hero > *:not(.hero-bg) { position: relative; z-index: 2; }
+  .hero-logo { width: min(560px, 86vw); filter: drop-shadow(0 2px 18px rgba(0,0,0,.25)); }
+  .hero-sub {
+    margin-top: 26px; font-family: 'Shippori Mincho', serif; font-size: clamp(16px, 2.2vw, 20px); letter-spacing: .14em;
+  }
+  .hero-sub .en { color: rgba(255,255,255,.8); font-size: 17px; letter-spacing: .03em; }
+  .hero-note {
+    margin-top: 30px; display: inline-block; padding: 8px 20px; border: 1px solid rgba(255,255,255,.55);
+    border-radius: 999px; font-size: 13px; letter-spacing: .08em; color: rgba(255,255,255,.92);
+  }
+
+  /* ── sections ── */
+  section { padding: 76px 22px; }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  .narrow { max-width: 680px; margin: 0 auto; }
+  h2 {
+    margin: 0 0 30px; text-align: center; color: var(--green);
+    font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: clamp(22px, 3vw, 28px); letter-spacing: .12em; line-height: 1.5;
+  }
+  h2 .en { color: var(--wood); font-size: 18px; letter-spacing: .04em; font-weight: 500; }
+  .lily-mark { display: block; width: 46px; margin: 0 auto 14px; opacity: .9; }
+  p { margin: 0 0 1.1em; }
+
+  .intro { text-align: center; background: var(--white); }
+  .intro p { font-family: 'Shippori Mincho', serif; font-size: 17px; line-height: 2.1; }
+  .intro p .en { font-size: 18px; }
+
+  /* Christmas */
+  .xmas { background: var(--green-soft); }
+  .xmas-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+  .xmas-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .xmas-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; box-shadow: 0 6px 20px rgba(22,58,38,.14); }
+  .xmas-photos img:first-child { grid-row: span 2; aspect-ratio: auto; height: 100%; }
+  .xmas-text h2 { text-align: left; }
+  .tag {
+    display: inline-block; margin-bottom: 14px; padding: 3px 14px; border-radius: 999px;
+    background: var(--green); color: #fff; font-size: 13px; letter-spacing: .1em;
+  }
+  .order {
+    margin-top: 24px; padding: 20px 22px; background: var(--white); border-left: 4px solid var(--wood);
+    border-radius: 2px; font-size: 15px;
+  }
+  .order p { margin: 0 0 .8em; }
+  .order p:last-child { margin-bottom: 0; }
+  .order strong { color: var(--green); font-family: 'Shippori Mincho', serif; font-size: 22px; }
+
+  /* gallery */
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; grid-auto-flow: dense; }
+  .gallery-grid figure { margin: 0; background: var(--white); padding: 10px 10px 8px; box-shadow: 0 4px 16px rgba(22,58,38,.08); }
+  .gallery-grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .gallery-grid .wide { grid-column: span 2; }
+  .gallery-grid .wide img { aspect-ratio: 8 / 5; }
+  .gallery-grid figcaption { padding-top: 8px; font-size: 13px; color: var(--ink-dim); text-align: center; }
+  .gallery-grid figcaption .en { display: inline; font-size: 14px; margin: 0 0 0 6px; }
+
+  /* coming soon */
+  .soon { background: var(--green); color: #fff; text-align: center; }
+  .soon h2 { color: #fff; }
+  .soon h2 .en, .soon .en { color: rgba(255,255,255,.75); }
+  .soon p { font-family: 'Shippori Mincho', serif; font-size: 17px; }
+
+  footer { background: var(--green-deep); color: rgba(255,255,255,.8); text-align: center; padding: 46px 22px 40px; font-size: 13px; }
+  footer img { width: 88px; margin: 0 auto 16px; opacity: .95; }
+  footer a { color: rgba(255,255,255,.85); }
+  .foot-line { letter-spacing: .08em; }
+  .foot-back { margin-top: 18px; display: inline-block; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); }
+
+  @media (max-width: 760px) {
+    section { padding: 58px 18px; }
+    .xmas-grid { grid-template-columns: 1fr; gap: 28px; }
+    .xmas-text h2 { text-align: center; }
+    .xmas-text { text-align: center; }
+    .order { text-align: left; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .gallery-grid figure { padding: 6px 6px 4px; }
+    .gallery-grid .wide, .gallery-grid .m-wide { grid-column: span 2; }
+    .gallery-grid .m-wide img { aspect-ratio: 8 / 5; }
+    .gallery-grid figcaption .en { display: block; margin: 0; }
+    .intro br { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" lang="en">← Booha World</a>
+</header>
+
+<section class="hero" aria-label="森下ファーム">
+  <div class="hero-bg"><img src="assets/farm/lilies-1.webp" width="750" height="1000" alt="ユリが並ぶ農園のハウス"></div>
+  <h1 style="margin:0"><img class="hero-logo" src="assets/farm/logo-long-white.webp" alt="森下ファーム Morishita Farm" width="760" height="255"></h1>
+  <div class="hero-sub">千葉県富里市のユリ農園<span class="en" lang="en">A lily farm in Tomisato, Chiba</span></div>
+  <div class="hero-note">一般公開に向けて準備中</div>
+</section>
+<div class="wood" aria-hidden="true"></div>
+
+<section class="intro">
+  <div class="narrow">
+    <img class="lily-mark" src="assets/farm/logo-circle-green.webp" alt="" width="46" height="46">
+    <p>富里の畑とハウスで、ユリを育てている農園です。<br>いま、みなさまをお迎えする準備を少しずつ進めています。
+      <span class="en" lang="en">We grow lilies in the fields and greenhouses of Tomisato.<br>Little by little, we are getting ready to welcome visitors.</span></p>
+  </div>
+</section>
+
+<section class="xmas" id="christmas">
+  <div class="wrap xmas-grid">
+    <div class="xmas-photos">
+      <img src="assets/farm/christmas-1.webp" width="828" height="1100" alt="ユリと松の小枝のクリスマスアレンジメント" loading="lazy">
+      <img src="assets/farm/christmas-2.webp" width="825" height="1100" alt="森下ファームの紙で包んだアレンジメント" loading="lazy">
+      <img src="assets/farm/christmas-3.webp" width="828" height="1100" alt="クリスマスの飾りと並んだアレンジメント" loading="lazy">
+    </div>
+    <div class="xmas-text">
+      <span class="tag">ご予約受付中</span>
+      <h2>クリスマスアレンジメント<span class="en" lang="en">Christmas arrangement</span></h2>
+      <p>長い茎のユリで、つぼみは全部で25〜26個。農園の松の小枝と、先端を金色に彩った枝を合わせ、グリーンの間に小さなサンタをしのばせました。つぼみが一輪ずつ開いていく様子をお楽しみください。クリスマスの贈り物に、学校やオフィス、ご自宅の玄関に飾るのもおすすめです。
+        <span class="en" lang="en">Long-stemmed lilies with 25 to 26 buds in all, pine sprigs from the farm, gold-tipped branches and a little Santa tucked into the greenery. Watch the lilies bloom one by one. A lovely Christmas gift, or display it in a vase at school, at the office or in your entryway.</span></p>
+      <div class="order">
+        <p class="price"><strong>1束 3,000円</strong>
+          <span class="en" lang="en">¥3,000 per bouquet</span></p>
+        <p>ご注文は、お受け取り希望日の1週間前までにお願いします。お受け取りは<a href="https://www.bryanharper.tokyo">ブライアン英会話教室</a>で。
+          <span class="en" lang="en">Please order at least one week before your pickup date. Pickup is at Bryan's English School.</span></p>
+        <p class="how">ご注文はメールで：<a href="mailto:bryans.english@gmail.com?subject=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E3%83%A6%E3%83%AA%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88">bryans.english@gmail.com</a><br>受付は12月27日まで。お気軽にお問い合わせください。
+          <span class="en" lang="en">Order by email: bryans.english@gmail.com. Orders until December 27. Feel free to email and ask.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wood" aria-hidden="true"></div>
+
+<section class="gallery" id="farm">
+  <div class="wrap">
+    <h2>農園の風景<span class="en" lang="en">Around the farm</span></h2>
+    <div class="gallery-grid">
+      <figure><img src="assets/farm/lilies-3.webp" width="639" height="850" alt="出荷前のユリのつぼみ" loading="lazy"><figcaption>出荷を待つユリ<span class="en" lang="en">Lilies ready to go</span></figcaption></figure>
+      <figure><img src="assets/farm/lilies-2.webp" width="830" height="1100" alt="束ねる前のユリ" loading="lazy"><figcaption>収穫したユリ<span class="en" lang="en">Fresh from the greenhouse</span></figcaption></figure>
+      <figure><img src="assets/farm/flowers-1.webp" width="637" height="850" alt="色鮮やかなアスター" loading="lazy"><figcaption>季節の花<span class="en" lang="en">Seasonal flowers</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/lilies-4.webp" width="850" height="640" alt="ハウスの中のトラクター" loading="lazy"><figcaption>ハウスの土づくり<span class="en" lang="en">Preparing the soil</span></figcaption></figure>
+      <figure><img src="assets/farm/flowers-3.webp" width="640" height="850" alt="黄色い小菊" loading="lazy"><figcaption>小菊<span class="en" lang="en">Spray chrysanthemums</span></figcaption></figure>
+      <figure class="m-wide"><img src="assets/farm/flowers-2.webp" width="640" height="850" alt="白い小菊" loading="lazy"><figcaption>白い小菊<span class="en" lang="en">White chrysanthemums</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/lilies-5.webp" width="850" height="639" alt="耕したばかりのハウス" loading="lazy"><figcaption>次のユリのために<span class="en" lang="en">Ready for the next lilies</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="soon">
+  <div class="narrow">
+    <h2>一般公開に向けて準備中<span class="en" lang="en">Opening to visitors soon</span></h2>
+    <p>農園の新しい知らせは、このページでお伝えします。
+      <span class="en" lang="en">News from the farm will be posted on this page.</span></p>
+  </div>
+</section>
+
+<footer>
+  <img src="assets/farm/logo-circle-white.webp" alt="" width="88" height="88">
+  <div class="foot-line">森下ファーム · Morishita Farm · 千葉県富里市</div>
+  <a class="foot-back" href="index.html" lang="en">Booha World</a>
+</footer>
+
+</body>
+</html>
