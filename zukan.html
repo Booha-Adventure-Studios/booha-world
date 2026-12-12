@@ -94,6 +94,9 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .hero-title{font-family:'Notable',sans-serif;font-size:clamp(28px,5vw,46px);color:var(--ivory);letter-spacing:.08em;line-height:1.1;margin-bottom:10px;}
 .hero-sub{font-size:13.5px;color:var(--muted);max-width:400px;margin:0 auto;line-height:1.8;font-style:italic;}
 .jp .hero-sub{font-family:'Noto Serif JP',serif;font-style:normal;font-size:13px;}
+.reader-note{display:block;width:fit-content;max-width:min(520px,100%);margin:18px auto 0;padding:9px 18px;border:1px solid var(--bone);border-radius:999px;color:var(--ivory);background:rgba(216,207,192,.07);font-size:14px;font-weight:700;line-height:1.6;text-align:center;letter-spacing:.02em;}
+.jp .reader-note{font-family:'Noto Serif JP',serif;font-size:13.5px;}
+.reader-note span{display:inline-block;}
 
 .lang-pill-wrap{display:flex;justify-content:center;margin:28px 0 0;}
 .lang-pill{display:flex;background:var(--surface);border:1px solid var(--border2);border-radius:999px;padding:3px;}
@@ -329,6 +332,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
     <div class="hero-eyebrow">Karasuki</div>
     <h1 class="hero-title">ZUKAN</h1>
     <p class="hero-sub" id="hero-sub">カラスキーで出会ったものたちの記録。<br>見たものは、あなたを見ている。</p>
+    <p class="reader-note" id="reader-note"><span>小説『カラスキー』の物語より。</span><span>中高生以上の読者向けです。</span></p>
   </header>
   <div class="lang-pill-wrap">
     <div class="lang-pill" role="group" aria-label="Language">
@@ -1243,6 +1247,9 @@ function setLang(lang){
   document.getElementById('hero-sub').innerHTML=jp
     ?'カラスキーで出会ったものたちの記録。<br>見たものは、あなたを見ている。'
     :'A record of what was found in Karasuki.<br>What you see looks back.';
+  document.getElementById('reader-note').innerHTML=jp
+    ?'<span>小説『カラスキー』の物語より。</span><span>中高生以上の読者向けです。</span>'
+    :'Stories from the Karasuki novel, written for older readers.';
   document.getElementById('section-label').textContent=`${jp?'登場人物':'Characters'} · ${String(CHARACTERS.length).padStart(3,'0')}`;
   buildGrid();
   buildIllus();
