@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="英語を学ぶということ。上達にかかる時間、家庭での練習、教師と生徒それぞれの役割を正直に説明します。An honest explanation of what learning English takes, from Bryan's English School.">
+  <link rel="canonical" href="https://booha-adventure-studios.github.io/booha-world/learning-english.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Booha World">
+  <meta property="og:title" content="英語を学ぶということ | Learning English: The Honest Truth">
+  <meta property="og:description" content="上達にかかる時間、家庭での練習、教師と生徒それぞれの役割。An honest explanation of what learning English takes.">
+  <meta property="og:url" content="https://booha-adventure-studios.github.io/booha-world/learning-english.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="author" content="Bryan Harper">
+  <meta name="theme-color" content="#1d1714">
+  <title>英語を学ぶということ | ブライアン英会話教室</title>
+  <link rel="icon" type="image/png" href="assets/img/booha-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "英語を学ぶということ：正直にお伝えします",
+    "alternativeHeadline": "Learning English: The Honest Truth",
+    "inLanguage": ["ja", "en"],
+    "url": "https://booha-adventure-studios.github.io/booha-world/learning-english.html",
+    "author": { "@type": "Person", "name": "Bryan Harper", "url": "https://www.bryanharper.tokyo" }
+  }
+  </script>
+  <style>
+    :root {
+      --bark: #1d1714;
+      --felt: #2a211c;
+      --felt-2: #342922;
+      --yellow: #f5c542;
+      --chalk: #f1e7d4;
+      --dust: #a99b87;
+      --mint: #8fd1b0;
+      --line: rgba(241, 231, 212, .12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      color: var(--chalk);
+      background:
+        radial-gradient(ellipse 60% 40% at 85% 0%, rgba(245, 197, 66, .10), transparent 70%),
+        var(--bark);
+      font: 400 17px/1.9 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', system-ui, sans-serif;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 6px; }
+
+    /* Language: one language shown at a time */
+    html[data-lang="ja"] .en, html[data-lang="en"] .ja { display: none !important; }
+
+    .wrap { width: min(820px, 100% - 40px); margin: 0 auto; }
+
+    /* Top bar */
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: .95rem; white-space: nowrap; min-width: 0; }
+    .brand img { width: 34px; height: 34px; }
+    .lang { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--felt); }
+    .lang button {
+      min-width: 76px; padding: 6px 14px; border: 0; border-radius: 999px; background: transparent;
+      color: var(--dust); font-family: inherit; font-weight: 700; font-size: .82rem; line-height: 1.2; cursor: pointer; white-space: nowrap;
+    }
+    .lang button[aria-pressed="true"] { background: var(--yellow); color: var(--bark); }
+
+    /* Hero */
+    .hero { padding: 30px 0 34px; }
+    .eyebrow { margin: 0 0 10px; color: var(--yellow); font-weight: 700; font-size: .9rem; letter-spacing: .06em; }
+    .hero h1 { margin: 0 0 16px; font-weight: 900; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.2; }
+    html[data-lang="en"] .hero h1 { letter-spacing: -.01em; }
+    .hero p { margin: 0; max-width: 36em; opacity: .86; font-size: 1.05rem; }
+
+    /* Short version */
+    .summary { margin: 0 0 18px; padding: 26px 28px 20px; border-radius: 22px; background: var(--felt); border-top: 4px solid var(--yellow); }
+    .summary h2 { margin: 0 0 14px; font-weight: 900; font-size: 1.35rem; color: var(--yellow); }
+    .summary ul { margin: 0; padding: 0; list-style: none; }
+    .summary li { position: relative; padding: 0 0 14px 22px; }
+    .summary li::before { content: ''; position: absolute; left: 2px; top: .75em; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); }
+    .summary li b { color: var(--chalk); }
+
+    .good { margin: 0 0 56px; padding: 18px 22px; border-left: 3px solid var(--mint); border-radius: 0 16px 16px 0; background: var(--felt); }
+    .good h2 { margin: 0 0 6px; font-size: 1.1rem; font-weight: 900; color: var(--mint); }
+    .good p { margin: 0; }
+
+    .more { margin: 0 0 8px; color: var(--dust); font-size: .95rem; }
+
+    /* Long version */
+    article section { padding: 34px 0 6px; border-top: 1px solid var(--line); }
+    article h2 { margin: 0 0 16px; font-weight: 900; font-size: clamp(1.45rem, 3.4vw, 1.9rem); line-height: 1.35; }
+    article p { margin: 0 0 16px; }
+    article ul { margin: 0 0 18px; padding-left: 1.3em; }
+    article li { padding: 2px 0; }
+    article li::marker { color: var(--yellow); }
+    .pull { font-weight: 700; color: var(--yellow); }
+    .quiet { color: var(--dust); font-size: .93rem; }
+
+    table { width: 100%; margin: 6px 0 16px; border-collapse: collapse; font-size: .96rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--dust); font-weight: 700; font-size: .86rem; }
+    td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    td:first-child { font-weight: 700; white-space: nowrap; }
+    tr.hl td { color: var(--yellow); }
+
+    .close { margin-top: 10px; padding: 26px 28px; border-radius: 22px; background: var(--felt); }
+    .close p:last-child { margin-bottom: 0; }
+
+    .mail { color: var(--yellow); font-weight: 700; text-underline-offset: 4px; word-break: break-all; }
+
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 50px; padding: 26px 0 40px; border-top: 1px solid var(--line); color: var(--dust); font-size: .88rem; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--yellow); }
+
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .wrap { width: calc(100% - 32px); }
+      .lang button { min-width: 0; padding: 6px 12px; }
+      .brand span { font-size: .82rem; }
+      .summary, .close { padding: 22px 20px 16px; }
+      th, td { padding: 8px 6px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="https://www.bryanharper.tokyo">
+        <img src="assets/img/booha-favicon.png" alt="" width="34" height="34">
+        <span><span class="ja">ブライアン英会話教室</span><span class="en">Bryan's English School</span></span>
+      </a>
+      <div class="lang" role="group" aria-label="言語 / Language">
+        <button type="button" data-set-lang="ja" aria-pressed="true" lang="ja">日本語</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en">English</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow"><span class="ja">正直にお伝えします</span><span class="en">The honest truth</span></p>
+        <h1><span class="ja">英語を学ぶということ</span><span class="en">Learning English</span></h1>
+        <p>
+          <span class="ja">英語が上達するまでにどれくらいの時間がかかるのか。家で何をすればいいのか。教師にできること、できないこと。入会を考えている方にも、在校生のご家庭にも、知っておいていただきたいことをまとめました。</span>
+          <span class="en">How long English really takes, what to do at home, and what a teacher can and can't do. This is what I want every family to know, whether you're thinking about joining or already with us.</span>
+        </p>
+      </section>
+
+      <div class="summary">
+        <h2><span class="ja">まとめ</span><span class="en">The short version</span></h2>
+        <ul class="ja">
+          <li><b>どの生徒も伸びます。</b>必要なのは才能ではなく、時間と毎日の練習です。</li>
+          <li><b>教えるのは私の仕事。学ぶのは生徒の仕事です。</b>私はレッスン、教材、フィードバック、練習の場を用意します。でも、生徒の代わりに学ぶことはできません。</li>
+          <li><b>大切なのは「何年」ではなく「何時間」。</b>週1回50分のレッスンは、1年で約40時間です。日常会話ができるレベル（B1）には、ふつう350〜400時間かかり、日本語を話す人はさらに時間がかかることも多いです。</li>
+          <li><b>伸びを決めるのは毎日の練習です。</b>1日20分練習するだけで、英語にふれる時間はレッスンだけの約4倍になります。</li>
+          <li><b>小さい子どもは、実際より進んでいるように見えることがあります。</b>小さい頃の英語は短く、決まった形のものが多く、検定も「わかる」力が中心です。本当の「話す力」は、何年も気づかれないことがあります。</li>
+          <li><b>保護者の方も大切な一員です。</b>特に小さいお子さんの場合、家庭での習慣が伸びを大きく左右します。</li>
+          <li><b>私が約束できること：</b>誠実なレッスン、正直なフィードバック、そして本当に学べる機会。<b>約束できないこと：</b>生徒本人にしかできない努力によって決まる結果。</li>
+        </ul>
+        <ul class="en">
+          <li><b>Every student can improve.</b> It takes time and daily practice, not talent.</li>
+          <li><b>Teaching is my job. Learning is the student's job.</b> I provide the lessons, materials, feedback and practice tools. I can't do the learning for anyone.</li>
+          <li><b>Years are misleading. Hours matter.</b> One 50-minute lesson a week adds up to about 40 hours a year. Reaching everyday conversation (B1) usually takes 350–400 hours, often more for Japanese speakers.</li>
+          <li><b>Daily practice is what moves the needle.</b> Just 20 minutes a day gives a student about four times as much English as lessons alone.</li>
+          <li><b>Young children can look further along than they are.</b> Early English is short and predictable, and tests mostly measure recognition. Real speaking ability can go unnoticed for years.</li>
+          <li><b>Parents are part of this.</b> Especially with younger children, home habits decide progress more than anything else.</li>
+          <li><b>What I promise:</b> honest teaching, honest feedback, and a real opportunity to learn. <b>What I can't promise:</b> results that depend on work only the student can do.</li>
+        </ul>
+      </div>
+
+      <div class="good">
+        <h2><span class="ja">良いニュース</span><span class="en">The good news</span></h2>
+        <p>
+          <span class="ja">伸び悩んでいる生徒に足りないのは、ほとんどの場合、能力ではなく英語にふれる時間です。それは変えられます。1日10分、20分の小さな習慣を1年続けると、できることは大きく変わります。</span>
+          <span class="en">When a student is stuck, what's missing is almost never ability. It's time with English, and that can change. Ten or twenty minutes a day, kept up for a year, changes what a student can do.</span>
+        </p>
+      </div>
+
+      <p class="more"><span class="ja">ここからは、くわしい説明です。</span><span class="en">The full explanation follows.</span></p>
+
+      <article>
+        <section id="whose-job">
+          <h2><span class="ja">学ぶのはだれの仕事？</span><span class="en">Whose job is it to learn?</span></h2>
+          <div class="ja">
+            <p>教師は、説明し、見本を見せ、直し、励まし、教材を作り、英語を使う機会を用意できます。良い教師は、学びをもっと楽しく、わかりやすく、効率的にできます。</p>
+            <p>でも、教師が生徒の代わりに学ぶことはできません。</p>
+            <p>これは、ほとんどのことに当てはまります。ピアノのレッスン代を払っても、ピアノが弾けるようにはなりません。ジムに入会しても、体は鍛えられません。英語のレッスンに通っても、それだけで英語が話せるようにはなりません。</p>
+            <p class="pull">教育はサービスです。学ぶことは行動です。一方にお金を払っても、もう一方が保証されるわけではありません。</p>
+            <p>これは、教え方が悪くてもいいという意味ではありません。私は自分の役割を真剣に考えています。ただ、教えることと学ぶことは別のことで、その両方が必要だということです。</p>
+            <p>小さいお子さんの場合、「生徒の仕事」は保護者の方と一緒に担うものです。7歳の子どもに、ひとりで勉強の習慣を作ることは期待できません。家でだれかが、それを支える必要があります。</p>
+          </div>
+          <div class="en">
+            <p>A teacher can explain, demonstrate, correct, encourage, create materials and give students chances to use English. A good teacher makes learning more interesting, more accessible and more efficient.</p>
+            <p>But a teacher cannot learn on a student's behalf.</p>
+            <p>This is true of almost everything. Paying for piano lessons doesn't make someone a pianist. Joining a gym doesn't make someone fit. Attending English lessons doesn't make someone an English speaker.</p>
+            <p class="pull">Education is a service. Learning is an activity. Paying for one doesn't guarantee the other.</p>
+            <p>That doesn't excuse poor teaching. I take my side of this seriously. It simply means teaching and learning are two different things, and both have to happen.</p>
+            <p>For younger children, the student's share of the work is shared with their parents. A seven-year-old can't be expected to build a study habit alone. Someone at home has to help make it happen.</p>
+          </div>
+        </section>
+
+        <section id="how-long">
+          <h2><span class="ja">本当はどれくらい時間がかかる？</span><span class="en">How long does it actually take?</span></h2>
+          <p>
+            <span class="ja">ケンブリッジ英語検定（Cambridge English）は、まったくの初心者から各レベルに届くまでの、おおよその学習時間を次のように示しています。</span>
+            <span class="en">Cambridge English gives these approximate guided learning hours, starting from zero:</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th><span class="ja">レベル</span><span class="en">Level</span></th>
+                <th><span class="ja">できること</span><span class="en">What it means</span></th>
+                <th class="num"><span class="ja">合計時間</span><span class="en">Total hours</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>A1</td><td><span class="ja">基本的なやりとり</span><span class="en">Basic communication</span></td><td class="num">90–100</td></tr>
+              <tr><td>A2</td><td><span class="ja">簡単な日常のやりとり</span><span class="en">Simple everyday communication</span></td><td class="num">180–200</td></tr>
+              <tr class="hl"><td>B1</td><td><span class="ja">自分の力で日常会話ができる</span><span class="en">Independent everyday conversation</span></td><td class="num">350–400</td></tr>
+              <tr><td>B2</td><td><span class="ja">より複雑で、自然な会話</span><span class="en">More complex, spontaneous conversation</span></td><td class="num">500–600</td></tr>
+              <tr><td>C1</td><td><span class="ja">高度なコミュニケーション</span><span class="en">Advanced communication</span></td><td class="num">700–800</td></tr>
+              <tr><td>C2</td><td><span class="ja">非常に高い熟達度</span><span class="en">Highly proficient</span></td><td class="num">1,000–1,200</td></tr>
+            </tbody>
+          </table>
+          <div class="ja">
+            <p>これは目安で、保証ではありません。母語、やる気、勉強の習慣、英語を使う機会によって大きく変わります。英語と日本語はとても違う言語なので、日本語を話す人は、これより時間がかかることも多いです。</p>
+            <p>では、ふつうのスケジュールと比べてみましょう。50分のレッスンを月4回受けると、<b>1年で40時間</b>です。6年間通っても240時間。丸一日に直すと、たった10日分です。</p>
+            <p>「6年間英語を習っています」という言葉は、聞こえるよりずっと少ない時間を意味していることがあります。</p>
+          </div>
+          <div class="en">
+            <p>These are estimates, not guarantees. Native language, motivation, study habits and chances to use English all change the number. English and Japanese are very different languages, so Japanese speakers often need more time, not less.</p>
+            <p>Now compare that with a typical schedule. One 50-minute lesson, four times a month, is <b>40 hours a year</b>. After six years, that's 240 hours: just ten full days of English.</p>
+            <p>So when someone says a child has "studied English for six years," that can mean much less than it sounds.</p>
+          </div>
+        </section>
+
+        <section id="home-study">
+          <h2><span class="ja">家でどれくらい練習すればいい？</span><span class="en">How much should a student practice at home?</span></h2>
+          <p>
+            <span class="ja">「この時間やれば必ず話せるようになる」という科学的な最低ラインはありません。でも、週1回レッスンを受ける生徒が毎日の習慣を作るための目安として、次の時間をおすすめします。</span>
+            <span class="en">There's no scientific minimum that guarantees results. But for students taking one lesson a week, these are reasonable starting points for building a daily habit:</span>
+          </p>
+          <ul class="ja">
+            <li>未就学児：5分（保護者と一緒に）</li>
+            <li>小学校低学年：10分</li>
+            <li>小学校高学年：15分</li>
+            <li>中学生：20分</li>
+            <li>高校生：20〜30分</li>
+            <li>大人：30分以上</li>
+          </ul>
+          <ul class="en">
+            <li>Preschool: 5 minutes, with a parent</li>
+            <li>Lower elementary: 10 minutes</li>
+            <li>Upper elementary: 15 minutes</li>
+            <li>Junior high: 20 minutes</li>
+            <li>High school: 20–30 minutes</li>
+            <li>Adults: 30 minutes or more</li>
+          </ul>
+          <p>
+            <span class="ja">これは「話せるようになるための目標」ではなく、スタート地点です。1年間（レッスン48回＋毎日の練習）で、合計時間はこう変わります。</span>
+            <span class="en">These are starting points, not fluency targets. Here's what they add up to over a year (48 lessons plus daily practice):</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th><span class="ja">レッスン＋毎日の練習</span><span class="en">Lessons plus daily practice</span></th>
+                <th class="num"><span class="ja">1年の合計</span><span class="en">Hours per year</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="ja">レッスンのみ</span><span class="en">Lessons only</span></td><td class="num">40</td></tr>
+              <tr><td><span class="ja">＋1日5分</span><span class="en">+ 5 min a day</span></td><td class="num">70</td></tr>
+              <tr><td><span class="ja">＋1日10分</span><span class="en">+ 10 min a day</span></td><td class="num">101</td></tr>
+              <tr><td><span class="ja">＋1日15分</span><span class="en">+ 15 min a day</span></td><td class="num">131</td></tr>
+              <tr class="hl"><td><span class="ja">＋1日20分</span><span class="en">+ 20 min a day</span></td><td class="num">162</td></tr>
+              <tr><td><span class="ja">＋1日30分</span><span class="en">+ 30 min a day</span></td><td class="num">223</td></tr>
+              <tr><td><span class="ja">＋1日60分</span><span class="en">+ 60 min a day</span></td><td class="num">405</td></tr>
+            </tbody>
+          </table>
+          <div class="ja">
+            <p>毎日の練習の目的は、宿題を終わらせることではありません。英語に何度も出会い、覚え、使ううちに、知らなかった英語が「知っている英語」になっていくことです。そうすれば、教室の時間を、先週忘れてしまったことの学び直しではなく、知っていることを使って伸ばす時間にできます。</p>
+            <p>そのためにあるのがブーハー・アドベンチャーです。3〜4分のデイリーチェックで毎日の習慣を始め、その週の英語を使ったゲームで練習を広げられます。レッスンとレッスンの間に、自分のペースで練習できる場所です。</p>
+          </div>
+          <div class="en">
+            <p>The point of daily practice isn't to finish homework. It's to meet, remember and use English again and again until it becomes familiar. Then class time can be spent building on what students know, instead of re-learning what they forgot since last week.</p>
+            <p>That's what Booha Adventure is for. The 3–4 minute Daily Check starts the habit, and the week's games build on it. It's a place to practice between lessons, at your own pace.</p>
+          </div>
+        </section>
+
+        <section id="stuck">
+          <h2><span class="ja">何年も通っているのに伸びないのはなぜ？</span><span class="en">Why do some students attend for years and not progress?</span></h2>
+          <p>
+            <span class="ja">多くの場合、頭の良さや才能の問題ではありません。いつも教師のせいとも限りません。よくある理由は次のとおりです。</span>
+            <span class="en">It usually isn't intelligence or talent, and it isn't always the teacher. Common reasons:</span>
+          </p>
+          <ul class="ja">
+            <li>英語にふれる時間が足りない</li>
+            <li>家での練習がほとんどない</li>
+            <li>覚えるだけで、使っていない</li>
+            <li>いつも教師から話しかけられるのを待っている</li>
+            <li>間違えないことを優先して、挑戦しない</li>
+            <li>テストに受かるためだけに勉強している</li>
+            <li>本人ではなく、ほかのだれかが通わせたいと思っている</li>
+            <li>「通っていること」を「伸びていること」だと思っている</li>
+          </ul>
+          <ul class="en">
+            <li>Not enough time with English</li>
+            <li>Little or no practice at home</li>
+            <li>Memorizing without using</li>
+            <li>Waiting for the teacher to start every exchange</li>
+            <li>Avoiding mistakes instead of trying things</li>
+            <li>Studying only to pass tests</li>
+            <li>Attending because someone else wants them to</li>
+            <li>Mistaking attendance for progress</li>
+          </ul>
+          <div class="ja">
+            <p>また、英語が「わかる」ことと、英語を「作れる」ことには大きな差があります。何百もの単語を知っていて、指示も理解でき、選択式のテストで良い点を取れても、自分で文を作るのは難しい生徒もいます。</p>
+            <p>聞き慣れた質問がわかること。それに自分の言葉で答えること。自分から質問すること。会話を続けること。これらはすべて別の力で、それぞれに練習が必要です。</p>
+          </div>
+          <div class="en">
+            <p>There's also a big gap between <em>recognizing</em> English and <em>producing</em> it. A student can know hundreds of words, follow instructions and do well on multiple-choice tests, and still struggle to make an original sentence.</p>
+            <p>Understanding a familiar question is one skill. Answering it in your own words is another. Asking your own question is another. Keeping a conversation going is another. Each one takes practice.</p>
+          </div>
+        </section>
+
+        <section id="young-children">
+          <h2><span class="ja">小さい子どもが実際より進んで見える理由</span><span class="en">Why young children can seem further along than they are</span></h2>
+          <div class="ja">
+            <p>小さい子どもは、数を数える、色の名前を言う、歌を歌う、決まった質問に答える、といったことを覚えます。これは本当の成果で、その年齢にぴったりの活動です。</p>
+            <p>ただ、求められていることはまだ多くありません。5歳の子どもは、日本語でも、意見の違いを説明したり、自分の考えを主張したりすることはあまり求められません。小さい子どもはもともと口数も少ないので、実際にはほとんど英語を作れないまま、何年も教室で楽しく過ごせてしまうことがあります。</p>
+            <p>検定がそれを見えにくくすることもあります。英検の低い級は「聞く・読む」が中心なので、合格しても、簡単な会話ができないことがあります。</p>
+            <p>子どもが大きくなると、日本語で言えることと英語で言えることの差がはっきりしてきます。中学生になって「急に英語ができなくなった」ように見えることがありますが、多くの場合、その差は前からあって、見えるようになっただけです。</p>
+            <p>早く始めることは、英語にふれる時間が十分にあれば効果があります。でも、週1回のレッスンだけで家での練習がなければ、早く始めても有利にはなりません。毎日練習する、やる気のある年上の初心者が、何年も通っていても練習していない子どもを追い越すことはよくあります。</p>
+          </div>
+          <div class="en">
+            <p>Young children learn to count, name colors, sing songs and answer familiar questions. These are real achievements and the right activities for their age.</p>
+            <p>But not much is asked of them yet. A five-year-old isn't expected to explain a disagreement or defend an opinion, even in Japanese. Young children also tend to say less overall, so a child can spend years happily in class while producing very little English, and nobody notices.</p>
+            <p>Tests can hide this, too. Lower Eiken grades mostly measure listening and reading, so a child can pass them and still be unable to hold a simple conversation.</p>
+            <p>As children get older, the gap between what they can say in Japanese and what they can say in English becomes obvious. It can look like English "stopped working" in junior high. Often the gap was there all along. It just became visible.</p>
+            <p>Starting young helps when there's enough exposure. Starting young with one lesson a week and no practice at home is not a head start. A motivated older beginner who practices daily will often pass a child who has attended for years without practicing.</p>
+          </div>
+        </section>
+
+        <section id="same-price">
+          <h2><span class="ja">なぜ全年齢で同じ月謝なのか</span><span class="en">Why every age pays the same</span></h2>
+          <div class="ja">
+            <p>アウトプットクラスの月謝は、未就学児から大人まで同じです。年齢が上の生徒の方が教えるのが難しい、ということはありません。年齢が上がるほど教室に求められることは増えますが、年上の生徒は、自分が何をすべきか、何をしていないかもわかっています。小さい子どもは多くの点で教えやすい一方、本当のレベルが見えにくくなります。年齢ごとに難しさは違いますが、私の側の努力は同じです。</p>
+          </div>
+          <div class="en">
+            <p>Output Class tuition is the same from preschool to adults. Older students aren't harder to teach. More is expected from the school as students get older, but older students also understand what they need to do, and what they're not doing. Younger students are easier to teach in many ways, but their real level is easier to miss. Each age has its own challenges, and the effort on my side is the same.</p>
+          </div>
+        </section>
+
+        <section id="quick-results">
+          <h2><span class="ja">英会話スクールが「すぐ話せる」と言う理由</span><span class="en">Why schools promise quick results</span></h2>
+          <div class="ja">
+            <p>英語教育はサービスであり、ビジネスでもあります。広告で魅力的に聞こえることが、教室で本当のこととは限りません。</p>
+            <p>「すぐに話せる」「自然な英語が身につく」「ネイティブのように覚える」「楽しく学んでペラペラに」</p>
+            <p>こうした言葉が魅力的なのは、正しいスクールや方法を選べば、難しさがなくなるように感じさせるからです。良い方法は学びを効率的にします。楽しいレッスンはやる気を高めます。良い教師は、むだな遠回りを減らしてくれます。</p>
+            <p>でも、そのどれも、生徒自身が学ぶ必要をなくすことはできません。</p>
+            <p>「定期的に練習が必要です。何千回も間違えます。ときにはもどかしい思いもします。それを何年も続けます」と広告するのは、とても難しいことです。でも、それが外国語を学ぶということの本当の姿です。</p>
+          </div>
+          <div class="en">
+            <p>English education is a service, and it's also a business. What sounds good in an ad isn't always what's true in a classroom.</p>
+            <p>"Learn English quickly." "Speak naturally." "Learn like a native speaker." "Have fun and become fluent."</p>
+            <p>These promises are appealing because they suggest the right school or method can take the difficulty away. A good method can make learning more efficient. Fun lessons can help motivation. A skilled teacher can help students avoid wasted effort.</p>
+            <p>None of these remove the need for the student to learn.</p>
+            <p>It's much harder to advertise the truth: you'll need to practice regularly, make thousands of mistakes, feel frustrated sometimes, and keep going for years. But that's what learning a language actually involves.</p>
+          </div>
+        </section>
+
+        <section id="fun">
+          <h2><span class="ja">楽しいことは大切。でも、楽しい＝上達ではない</span><span class="en">Fun is good. Fun isn't proof.</span></h2>
+          <div class="ja">
+            <p>レッスンは、できるかぎり楽しいものであるべきです。楽しいと、また来たくなり、英語を好きになれます。</p>
+            <p>でも、楽しかったことと、学んだことは同じではありません。とても楽しくても、あまり学ばないこともあります。苦労していても、大きく伸びていることもあります。</p>
+            <p>レッスンを楽しくする目的は、学びを支えることで、学びの代わりにすることではありません。</p>
+          </div>
+          <div class="en">
+            <p>Lessons should be enjoyable whenever possible. Enjoyment brings students back and helps them feel good about English.</p>
+            <p>But enjoying a lesson isn't the same as learning from it. A student can have a great time and learn very little. A student can struggle and make real progress.</p>
+            <p>The purpose of making lessons fun is to support learning, not replace it.</p>
+          </div>
+        </section>
+
+        <section id="where-you-stand">
+          <h2><span class="ja">今どこにいるかを知るために</span><span class="en">How you'll know where you stand</span></h2>
+          <div class="ja">
+            <p>後になって驚かれるよりも、早いうちに本当のことをお伝えしたいと思っています。生徒が英語で実際に何ができるのか、特に「わかる」だけでなく「話せる」のかを、正直にお伝えします。伸びていないときは、そうお伝えし、その理由を一緒に考えます。</p>
+            <p>ご家庭では、ぜひお子さんに英語を使ってもらってください。質問に答える、簡単なことを説明する、何か質問してみる。それだけで、どんなテストの点数よりも多くのことがわかります。</p>
+          </div>
+          <div class="en">
+            <p>I'd rather families hear the truth early than be surprised later. I'll be honest about what a student can actually do in English, especially speaking, not just what they recognize. If a student isn't progressing, I'll say so, and we'll talk about why.</p>
+            <p>At home, ask your child to use English: answer a question, explain something simple, ask something. That tells you more than any test score.</p>
+          </div>
+        </section>
+
+        <section id="promise">
+          <h2><span class="ja">私が約束すること</span><span class="en">What I promise</span></h2>
+          <div class="ja">
+            <p>良いレッスン、よく考えた教材、本当にやりとりする機会、正直なフィードバック、そして学びを支える環境です。</p>
+            <p>生徒には英語を楽しんでほしいと思っています。同時に、自分で学べるようになってほしいとも思っています。質問し、自分を表現し、試し、少しずつ私を必要としなくなっていくこと。私の仕事は、生徒がずっと教師に頼り続けるようにすることではありません。教師がいなくても学び続けられる力と習慣を身につける手助けをすることです。</p>
+          </div>
+          <div class="en">
+            <p>Good teaching, thoughtful materials, real chances to communicate, honest feedback, and an environment that supports learning.</p>
+            <p>I want students to enjoy English, but I also want them to become independent. I want them to ask questions, express themselves, experiment, and gradually need me less. My job isn't to keep students depending on a teacher forever. It's to help them build the skills and habits to keep learning without one.</p>
+          </div>
+          <div class="close">
+            <p>
+              <span class="ja">すべての生徒が英語を身につけると約束することはできません。</span>
+              <span class="en">I can't promise that every student will learn English.</span>
+            </p>
+            <p class="pull">
+              <span class="ja">すべての生徒に、英語を身につける機会があることは約束できます。</span>
+              <span class="en">I can promise that every student will have the opportunity to learn it.</span>
+            </p>
+            <p>
+              <span class="ja">その違いは、とても大切です。</span>
+              <span class="en">That difference matters.</span>
+            </p>
+          </div>
+        </section>
+
+        <section id="workshop">
+          <h2><span class="ja">教室ではなく、ワークショップ</span><span class="en">A workshop, not a classroom</span></h2>
+          <div class="ja">
+            <p>ワークショップとは、参加する場所です。私は道具、材料、手引き、そして場所を用意します。でも、そこに来た人が、実際に何かを作らなければなりません。</p>
+            <p class="pull">英語も同じです。教師は学びを楽にすることはできます。でも、学ぶ必要をなくすことはできません。</p>
+          </div>
+          <div class="en">
+            <p>A workshop means participation. I provide the tools, the materials, the guidance and the space. The person who comes has to actually make something.</p>
+            <p class="pull">English is no different. A teacher can make learning easier. A teacher can't make learning unnecessary.</p>
+          </div>
+          <p class="quiet">
+            <span class="ja">ご質問はお気軽にどうぞ：</span><span class="en">Questions are always welcome: </span>
+            <a class="mail" href="mailto:bryans.english@gmail.com">bryans.english@gmail.com</a>
+          </p>
+          <p class="quiet">
+            <span class="ja">学習時間の出典：Cambridge English（CEFRレベル別のガイド付き学習時間）。一般的な目安であり、日本の学習者向けの保証ではありません。</span>
+            <span class="en">Source for learning hours: Cambridge English, guided learning hours by CEFR level. These are general estimates, not Japan-specific guarantees.</span>
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <span><span class="ja">ブライアン英会話教室（千葉県富里市）</span><span class="en">Bryan's English School, Tomisato, Chiba</span></span>
+      <nav aria-label="Links">
+        <a href="school.html"><span class="ja">クラスと料金</span><span class="en">Classes and prices</span></a>
+        <a href="https://booha-adventure-studios.github.io/booha-world/"><span class="ja">ブーハーワールド</span><span class="en">Booha World</span></a>
+        <a href="https://www.bryanharper.tokyo"><span class="ja">公式サイト</span><span class="en">School website</span></a>
+      </nav>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var TITLES = { ja: '英語を学ぶということ | ブライアン英会話教室', en: "Learning English: The Honest Truth | Bryan's English School" };
+      var buttons = document.querySelectorAll('[data-set-lang]');
+
+      function setLang(lang, updateUrl) {
+        if (lang !== 'en') lang = 'ja';
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        document.title = TITLES[lang];
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
+        if (updateUrl && window.history && history.replaceState) {
+          var url = new URL(window.location.href);
+          if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+          history.replaceState(null, '', url.toString());
+        }
+      }
+
+      // Japanese unless the link itself asks for English (?lang=en). No choice is remembered.
+      var params = new URLSearchParams(window.location.search);
+      setLang(params.get('lang') === 'en' ? 'en' : 'ja', false);
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); });
+      });
+    })();
+  </script>
+</body>
+</html>
