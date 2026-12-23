@@ -24,6 +24,7 @@ Key facts:
 
 ## School and classes
 
+- [School-collected reviews (English and Japanese)](https://booha-adventure-studios.github.io/booha-world/reviews.txt): 17 testimonials collected by Bryan's English School, with a disclosure explaining how the feedback was collected.
 - [Classes, tuition and learning system](https://booha-adventure-studios.github.io/booha-world/school.html): Output Class, Juku Class, private lessons, schedule and fees
 - [Curricula](https://booha-adventure-studios.github.io/booha-world/curricula.html): the three curriculum tracks and how each class uses them
 - [Parent guide](https://booha-adventure-studios.github.io/booha-world/how-to.html): installing the app and the weekly routine
