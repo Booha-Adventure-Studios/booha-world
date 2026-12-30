@@ -26,7 +26,7 @@ The student-facing Booha Adventure app is maintained in a separate repository:
 | `index.html` | Landing page with animated floating orbs and audio |
 | `adventure.html` | Public overview of Booha Adventure, its curricula, class formats, and access |
 | `about-booha-adventure.html` | Fact sheet: what Booha Adventure is, in plain Japanese and English, for families, search engines and AI assistants |
-| `tour.html` | Guided tour of the app built from real screens: the weekly rhythm (Daily Check, Blitz, then the Maze), the worlds, Karasuki Cards, oddities, rewards, progress, and the Juku Class. Japanese by default, with an English toggle (`?lang=en` opens it in English) |
+| `tour.html` | Guided tour of the app built from real screens: the weekly rhythm (Daily Check, Blitz, then the Maze), the worlds, Karasuki Cards, oddities, talking medals, the seven profiles, and the Juku Class. Japanese by default, with an English toggle (`?lang=en` opens it in English) |
 | `how-to.html` | Parent installation and usage guide, shared by direct link or QR code; intentionally not in public navigation |
 | `school.html` | Output Class and Juku Class formats, lesson pricing, and learning system |
 | `curricula.html` | Three curriculum tracks with interactive design |
@@ -60,14 +60,14 @@ Key features:
 - Authorized PIN access and saved learning progress
 - Three curriculum tracks: Pre-Boo, Boo-riculum, and Boo-Continuum
 - Weekly study decks with vocabulary, sentences, questions, audio, and Japanese support
-- A three-to-four-minute, all-tap Daily Check before the first adventure each day, with an honest Skip option and a reminder (never a lock) until it is done; profiles record the first and best results
+- A three-to-four-minute Daily Check before the first adventure each day: listen, say it out loud, then a five-question quiz, with an honest Skip option and a reminder (never a lock) until it is done; profiles record the first and best results
 - Nine weekly Maze games, plus four extra practice games (Booha Bites, Echo, Vowel Pop and Don't Talk to Poopika) and a Week Boss fight
-- Three timed Blitz rounds built from the week's homework, cleared during the week before the Maze; clearing all three unlocks that week's surprise and the Karasuki Card challenge, and students who have done that day's Daily Check and the Blitz get a special welcome at the Maze
-- Four explorable story worlds: Karasuki, Utsuroba, Muenba, and Grimmerglen. Karasuki is the hub; the last three open for the week after all nine Maze games in one curriculum are completed. Akiya is a study space inside Utsuroba that opens with at least ★★ on all nine games in one curriculum that week
+- Three timed Blitz rounds built from the week's homework, cleared during the week before the Maze; clearing all three unlocks that week's guide and the Karasuki Card challenge, and students who have done that day's Daily Check and the Blitz get a special welcome at the Maze
+- Four explorable story worlds: Karasuki, Utsuroba, Muenba, and Grimmerglen. Karasuki is the hub; the last three open for the week with at least one star in all nine Maze games in one curriculum. Akiya, a spooky bonus escape game, and the arcade open until Sunday with ★★ on all nine games in one curriculum, all three Blitz rounds and that day's Daily Check
 - Karasuki Cards: an in-game collectible card series won through a word-memory challenge
 - Oddities: strange, permanent collectibles hidden in Karasuki, earned with Daily Checks and Blitz and found by following a clue
 - Rainbow stars for prepared students, weekly medals, permanent tokens, weekly postcards, and an arcade
-- Adventure Log, My Adventure, and world-specific profile pages for progress and achievements
+- Seven profile pages for progress and achievements (Adventure Log, My Adventure, Arcade, Utsuroba, Muenba, Grimmerglen, Millersburg), with medals that speak a short English sentence
 - Typing games use Booha's own on-screen keyboard: no autocomplete, suggestions, or pasting
 - The same weekly content supports flipped Output Class lessons and Juku Class
 - Bilingual English/Japanese learning throughout
