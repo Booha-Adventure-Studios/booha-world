@@ -212,6 +212,7 @@
   .world h3{font-size:1.2rem; font-weight:900; color:var(--c); line-height:1.4;}
   .world h3 small{font-size:.6em; color:var(--muted); margin-left:8px; letter-spacing:.08em;}
   .world p{margin:6px 0 0; font-size:.9rem; color:var(--muted);}
+  .world.wide{grid-column:1/-1;}
   @media(max-width:700px){ .worlds{grid-template-columns:1fr;} }
 
   /* arcade */
@@ -339,8 +340,8 @@
         <div class="facts"><span class="ja">単語5・文5・質問5</span><span class="ja">聞く → 話す</span><span class="ja">クイズ5問（リスニング2問）</span><span class="ja">入力なし</span><span class="en">5 words · 5 sentences · 5 questions</span><span class="en">Listen, then speak</span><span class="en">5-question quiz, 2 by ear</span><span class="en">No typing</span></div>
       </div>
       <div class="shots">
-        <div class="dev"><img src="assets/tour/v6-daily-turn.webp" alt="Daily Check: YOUR TURN, say it out loud" width="1000" height="611" loading="lazy" decoding="async"></div>
         <div class="dev"><img src="assets/tour/v6-daily-start.webp" alt="The start screen with Daily Check, Already know it? and Skip today" width="1000" height="751" loading="lazy" decoding="async"></div>
+        <div class="dev"><img src="assets/tour/v6-daily-turn.webp" alt="Daily Check: YOUR TURN, say it out loud" width="1000" height="611" loading="lazy" decoding="async"></div>
       </div>
     </div>
   </section>
@@ -480,18 +481,21 @@
   <div class="wrap">
     <div class="lockline"><b>9 / 9 ★</b><span class="ja">同じカリキュラムの9つのゲームすべてで★1つ以上を取ると、その週はうつろば・むえんば・グリマーグレン・ミラーズバーグが開きます。カラスキーとトークタイムの家は、いつでも入れます。</span><span class="en">Earn at least ★ in all nine Maze games in one curriculum to open Utsuroba, Muenba, Grimmerglen, and Millersburg for the week. Karasuki and the Talk Time House are always open.</span></div>
     <div class="worlds">
-      <article class="world" style="--c:var(--w-karasuki)"><img src="assets/tour/karasuki-room-01.webp" alt="Karasuki" width="1000" height="616" loading="lazy" decoding="async"><div class="in"><h3>カラスキー<small>KARASUKI</small></h3>
+      <article class="world" style="--c:var(--w-karasuki)"><img src="assets/tour/v7-intro-karasuki.webp" alt="Karasuki" width="1200" height="675" loading="lazy" decoding="async"><div class="in"><h3>カラスキー<small>KARASUKI</small></h3>
         <p class="ja">忘れられたものが行く世界。迷路のゲームをクリアすると、旅人たちが現れます。なかま、いたずら、きけんの3種類。全部で36人。ヌーピーのような旅の訪問者も立ち寄ります。ときどき、ここにあるはずのない「ふしぎなもの」も。</p>
         <p class="en">Where forgotten things go. Finish a maze game and wanderers appear: friendly, mischievous, or dangerous. Thirty-six to find, and travelers like Nuppi stop by too. Sometimes, so does something that does not belong.</p></div></article>
-      <article class="world" style="--c:var(--w-utsuroba)"><img src="assets/tour/utsuroba-room-01.webp" alt="Utsuroba" width="1000" height="616" loading="lazy" decoding="async"><div class="in"><h3>うつろば<small>UTSUROBA</small></h3>
+      <article class="world" style="--c:var(--w-utsuroba)"><img src="assets/tour/v7-intro-utsuroba.webp" alt="Utsuroba" width="1200" height="675" loading="lazy" decoding="async"><div class="in"><h3>うつろば<small>UTSUROBA</small></h3>
         <p class="ja">消えない記憶の部屋。6人の漂流者が、英語で語られる記憶をひとつずつ持っています。「はじめ」「ケース」「ふかい」の3つの深さで読みます。順番、大事な一文、意味。正しく読めると、ランタンが灯ります。記憶を返したら、えはがきも。</p>
         <p class="en">A room for what stayed. Six drifters each hold one memory told in English. Read it at Starter, Case, or Deep depth: put it in order, find the line that matters, say what it means. Lanterns light as you read well, and a postcard follows when you give the memory back.</p></div></article>
-      <article class="world" style="--c:var(--w-muenba)"><img src="assets/tour/muenba-room-01.webp" alt="Muenba" width="1000" height="698" loading="lazy" decoding="async"><div class="in"><h3>むえんば<small>MUENBA</small></h3>
+      <article class="world" style="--c:var(--w-muenba)"><img src="assets/tour/v7-intro-muenba.webp" alt="Muenba" width="1200" height="675" loading="lazy" decoding="async"><div class="in"><h3>むえんば<small>MUENBA</small></h3>
         <p class="ja">霧に包まれた15の部屋に、5体のゴーストが隠れています。目ではなく、耳で探しましょう。見つけたら、英語の歌でつかまえます。</p>
         <p class="en">Fifteen foggy rooms, five ghosts hiding. Your eyes won't help, so use your ears. Then catch each ghost with a song in English.</p></div></article>
-      <article class="world" style="--c:var(--w-grimmerglen)"><img src="assets/tour/grimmerglen_01.webp" alt="Grimmerglen" width="1000" height="562" loading="lazy" decoding="async"><div class="in"><h3>グリマーグレン<small>GRIMMERGLEN</small></h3>
+      <article class="world" style="--c:var(--w-grimmerglen)"><img src="assets/tour/v7-intro-grimmerglen.webp" alt="Grimmerglen" width="1200" height="675" loading="lazy" decoding="async"><div class="in"><h3>グリマーグレン<small>GRIMMERGLEN</small></h3>
         <p class="ja">マリエッタは気持ちは覚えているけれど、それが何だったかは忘れてしまいます。マリエッタの「おひるのゆめ」に入って、なくしたことばを見つけてあげましょう。思い出は8つあります。</p>
         <p class="en">Marietta remembers the feeling, but not always the thing. Step into her daydreams and find the words she lost. There are eight memories to bring back.</p></div></article>
+      <article class="world wide" style="--c:#c0662d"><img src="assets/tour/v7-intro-millersburg.webp" alt="Millersburg" width="1200" height="675" loading="lazy" decoding="async"><div class="in"><h3>ミラーズバーグ<small>MILLERSBURG</small></h3>
+        <p class="ja">オクトーバーのふるさと。冬になると、町にかかしが現れます。町の中は英語だけ。聞いて答えて、夜明けまでがんばりましょう。</p>
+        <p class="en">October's hometown. In winter, scarecrows come to town. Everything here is in English: listen, answer, and hold on until dawn.</p></div></article>
     </div>
   </div>
 
@@ -506,12 +510,30 @@
         <p class="copy en">Meet them again and they have a line for you right there on the path. Tap once more to reread the story any time.</p>
         <div class="facts"><span class="ja">旅人36人</span><span class="ja">英語と日本語の物語</span><span class="en">36 wanderers</span><span class="en">Stories in English and Japanese</span></div>
       </div>
-      <div class="dev"><img src="assets/tour/v6-karasuki-meet.webp" alt="Meeting the wanderer Uhibon in Karasuki" width="1100" height="765" loading="lazy" decoding="async"></div>
+      <div class="dev"><img src="assets/tour/v7-karasuki-poopika.webp" alt="Meeting the wanderer Poopika in Karasuki" width="1100" height="765" loading="lazy" decoding="async"></div>
     </div>
   </section>
 
   <section class="sec">
     <div class="wrap row flip">
+      <div>
+        <div class="tag" style="--c:var(--w-utsuroba)"><span class="ja">うつろば・漂流者との会話</span><span class="en">Utsuroba · Talking to a drifter</span></div>
+        <h2 class="jh"><span class="ja">ネドの記憶を、見つけてあげよう</span><span class="en">Help Ned find his memory</span></h2>
+        <p class="copy ja">うつろばでは、漂流者のほうから話しかけてきます。ネドは大よろこび。でも、大事な記憶をなくしてしまったようです。英語のセリフは、ひとつずつ音声で何度でも聞けます。「はい」と答えたら、記憶をさがしに出かけましょう。</p>
+        <p class="copy ja">記憶が見つかったら、読む時間です。何が最初に起きて、次はどうなって、最後はどうなった？ 起きた順番にタップして、答えになる文をさがして、意味を考えます。こまったら、ヒントもお話の読み直しもできます。</p>
+        <p class="copy en">In Utsuroba, the drifters talk to you. Ned is delighted to see you, but he has lost a memory that matters to him. Every English line has its own play button, to hear as often as you like. Say yes, and go and look for it.</p>
+        <p class="copy en">Once the memory is found, it is time to read. What happened first, next and last? Tap the events in order, find the line that gives the answer, and think about what it means. If you get stuck, there is a hint, and the story is always there to read again.</p>
+        <div class="facts"><span class="ja">6人の漂流者</span><span class="ja">3つの深さ</span><span class="ja">音声つき</span><span class="en">6 drifters</span><span class="en">3 reading depths</span><span class="en">With audio</span></div>
+      </div>
+      <div class="shots">
+        <div class="dev"><img src="assets/tour/v7-utsuroba-ned.webp" alt="Ned the Oogle asks for help finding his memory" width="1100" height="765" loading="lazy" decoding="async"></div>
+        <div class="dev"><img src="assets/tour/v7-utsuroba-read.webp" alt="Reading Ned's memory: what happened first, next and last?" width="1100" height="765" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap row">
       <div>
         <div class="tag" style="--c:var(--w-muenba)"><span class="ja">むえんば・ゴーストの歌</span><span class="en">Muenba · A ghost's song</span></div>
         <h2 class="jh"><span class="ja">耳で探して、歌でつかまえる</span><span class="en">Find her by ear, catch her with a song</span></h2>
@@ -531,7 +553,7 @@
   </section>
 
   <section class="sec">
-    <div class="wrap row">
+    <div class="wrap row flip">
       <div>
         <div class="tag" style="--c:var(--w-grimmerglen)"><span class="ja">グリマーグレン・おひるのゆめ</span><span class="en">Grimmerglen · Daydreams</span></div>
         <h2 class="jh"><span class="ja">マリエッタの、おひるのゆめの中へ</span><span class="en">Inside Marietta's daydream</span></h2>
@@ -549,7 +571,7 @@
   </section>
 
   <section class="sec">
-    <div class="wrap row flip">
+    <div class="wrap row">
       <div>
         <div class="tag" style="--c:#c0662d"><span class="ja">迷路の裁判所から・ミラーズバーグ</span><span class="en">Through the Maze courthouse · Millersburg</span></div>
         <h2 class="jh"><span class="ja">オクトーバーの町で、夜明けまで</span><span class="en">October's town, until dawn</span></h2>
@@ -567,7 +589,7 @@
   </section>
 
   <section class="sec">
-    <div class="wrap row">
+    <div class="wrap row flip">
       <div>
         <div class="tag" style="--c:var(--w-akiya)"><span class="ja">こわいごほうび・あきや</span><span class="en">A spooky bonus reward · Akiya</span></div>
         <h2 class="jh"><span class="ja">空き家から、出られるかな</span><span class="en">Can you get out of the empty house?</span></h2>
@@ -584,7 +606,7 @@
   </section>
 
   <section class="sec">
-    <div class="wrap row flip">
+    <div class="wrap row">
       <div>
         <div class="tag" style="--c:var(--w-karasuki)"><span class="ja">カラスキーカード</span><span class="en">Karasuki Cards</span></div>
         <h2 class="jh"><span class="ja">覚えた単語で、旅人のカードを手に入れる</span><span class="en">Win a wanderer's card with the words you remember</span></h2>
@@ -597,7 +619,7 @@
     </div>
   </section>
   <section class="sec">
-    <div class="wrap row">
+    <div class="wrap row flip">
       <div>
         <div class="tag" style="--c:var(--w-karasuki)"><span class="ja">ふしぎなもの</span><span class="en">Oddities</span></div>
         <h2 class="jh"><span class="ja">カラスキーに、ここにあるはずのないもの</span><span class="en">Something in Karasuki that does not belong</span></h2>
