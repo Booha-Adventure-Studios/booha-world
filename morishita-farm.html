@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>森下ファーム｜千葉県富里市のユリ農園｜Morishita Farm</title>
-<meta name="description" content="森下ファームは千葉県富里市のユリ農園です。農園のユリで作るクリスマスアレンジメント（3,000円）のご予約を受け付けています。一般公開に向けて準備中です。">
+<meta name="description" content="森下ファームは千葉県富里市のユリ農園です。ピンクのユリ「テーブルダンス」を5本1,500円から、季節のフラワーアレンジメントを3,000円でお届けします。2027年の価格表を掲載しています。">
 <link rel="canonical" href="https://booha-adventure-studios.github.io/booha-world/morishita-farm.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Booha World">
 <meta property="og:title" content="森下ファーム｜Morishita Farm">
-<meta property="og:description" content="千葉県富里市のユリ農園。農園のユリで作るクリスマスアレンジメント、ご予約受付中。">
+<meta property="og:description" content="千葉県富里市のユリ農園。テーブルダンス5本1,500円から。2027年の価格表と農園の風景。">
 <meta property="og:url" content="https://booha-adventure-studios.github.io/booha-world/morishita-farm.html">
 <meta property="og:image" content="https://booha-adventure-studios.github.io/booha-world/assets/og/morishita-farm.jpg">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,12 @@
   "url": "https://booha-adventure-studios.github.io/booha-world/morishita-farm.html",
   "logo": "https://booha-adventure-studios.github.io/booha-world/assets/farm/logo-circle-green.webp",
   "image": "https://booha-adventure-studios.github.io/booha-world/assets/og/morishita-farm.jpg",
-  "address": { "@type": "PostalAddress", "addressLocality": "富里市", "addressRegion": "千葉県", "addressCountry": "JP" }
+  "address": { "@type": "PostalAddress", "addressLocality": "富里市", "addressRegion": "千葉県", "addressCountry": "JP" },
+  "makesOffer": [
+    { "@type": "Offer", "name": "テーブルダンス スタンダード 5本（1本につぼみ3個）", "price": "1500", "priceCurrency": "JPY" },
+    { "@type": "Offer", "name": "テーブルダンス プレミアム 5本（1本につぼみ4〜5個）", "price": "2000", "priceCurrency": "JPY" },
+    { "@type": "Offer", "name": "季節のフラワーアレンジメント", "price": "3000", "priceCurrency": "JPY" }
+  ]
 }
 </script>
 <style>
@@ -84,7 +89,7 @@
     text-align: center; color: #fff; overflow: hidden; padding: 90px 22px 70px;
   }
   .hero-bg { position: absolute; inset: 0; z-index: 0; }
-  .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+  .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 72%; }
   .hero::after {
     content: ""; position: absolute; inset: 0; z-index: 1;
     background: linear-gradient(180deg, rgba(14,40,26,.55) 0%, rgba(18,52,34,.45) 45%, rgba(14,40,26,.78) 100%);
@@ -95,10 +100,11 @@
     margin-top: 26px; font-family: 'Shippori Mincho', serif; font-size: clamp(16px, 2.2vw, 20px); letter-spacing: .14em;
   }
   .hero-sub .en { color: rgba(255,255,255,.8); font-size: 17px; letter-spacing: .03em; }
-  .hero-note {
-    margin-top: 30px; display: inline-block; padding: 8px 20px; border: 1px solid rgba(255,255,255,.55);
-    border-radius: 999px; font-size: 13px; letter-spacing: .08em; color: rgba(255,255,255,.92);
+  .hero-cta {
+    margin-top: 32px; padding: 11px 28px; background: var(--white); color: var(--green-deep);
+    border-radius: 3px; text-decoration: none; font-family: 'Shippori Mincho', serif; font-weight: 700; letter-spacing: .08em;
   }
+  .hero-cta:hover { background: #fff; }
 
   /* ── sections ── */
   section { padding: 76px 22px; }
@@ -116,25 +122,59 @@
   .intro p { font-family: 'Shippori Mincho', serif; font-size: 17px; line-height: 2.1; }
   .intro p .en { font-size: 18px; }
 
-  /* Christmas */
-  .xmas { background: var(--green-soft); }
-  .xmas-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
-  .xmas-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .xmas-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; box-shadow: 0 6px 20px rgba(22,58,38,.14); }
-  .xmas-photos img:first-child { grid-row: span 2; aspect-ratio: auto; height: 100%; }
-  .xmas-text h2 { text-align: left; }
-  .tag {
-    display: inline-block; margin-bottom: 14px; padding: 3px 14px; border-radius: 999px;
-    background: var(--green); color: #fff; font-size: 13px; letter-spacing: .1em;
+  /* Tabledance */
+  .lily { background: var(--green-soft); }
+  .split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+  .split h2 { text-align: left; }
+  .split p:last-child { margin-bottom: 0; }
+  .photo { padding: 10px; background: var(--white); box-shadow: 0 8px 26px rgba(22,58,38,.16); }
+  .photo img { width: 100%; object-fit: cover; }
+  .td-logo { width: 200px; margin: 0 0 22px; }
+  .pair { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; align-items: end; }
+  .pair .photo img { aspect-ratio: 3 / 4; }
+
+  /* price board: a paper price sheet on dark timber */
+  .prices {
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,.34) 0 2px, rgba(255,255,255,.045) 2px 4px, rgba(0,0,0,0) 4px 148px),
+      repeating-linear-gradient(90deg, rgba(0,0,0,.05) 0 3px, rgba(0,0,0,0) 3px 11px, rgba(255,255,255,.02) 11px 14px, rgba(0,0,0,0) 14px 23px),
+      linear-gradient(180deg, #4d3220, #3a2517);
   }
-  .order {
-    margin-top: 24px; padding: 20px 22px; background: var(--white); border-left: 4px solid var(--wood);
-    border-radius: 2px; font-size: 15px;
+  .sheet {
+    max-width: 820px; margin: 0 auto; padding: 48px 48px 40px; background: var(--white);
+    outline: 1px solid rgba(94,61,38,.45); outline-offset: -12px; box-shadow: 0 18px 50px rgba(0,0,0,.42);
   }
-  .order p { margin: 0 0 .8em; }
-  .order p:last-child { margin-bottom: 0; }
-  .order .note { font-size: 14px; color: var(--ink-dim); }
-  .order strong { color: var(--green); font-family: 'Shippori Mincho', serif; font-size: 22px; }
+  .grades { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 30px; border-top: 1px solid var(--wood); border-bottom: 1px solid var(--wood); }
+  .grade { padding: 22px 18px; text-align: center; }
+  .grade + .grade { border-left: 1px solid rgba(139,94,60,.4); }
+  .grade h3 { margin: 0; font-family: 'Shippori Mincho', serif; font-size: 20px; letter-spacing: .1em; color: var(--green); line-height: 1.5; }
+  .grade p { margin: 4px 0 0; line-height: 1.6; font-size: 15px; }
+  .grade .yen { margin-top: 10px; font-family: 'Shippori Mincho', serif; font-weight: 700; font-size: 26px; color: var(--wood-dark); }
+  .grade .yen small { font-size: 15px; font-weight: 500; }
+  .price-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .price-table th, .price-table td { padding: 10px 14px; text-align: right; border-bottom: 1px solid rgba(139,94,60,.22); line-height: 1.5; white-space: nowrap; }
+  .price-table th:first-child { text-align: left; }
+  .price-table thead th { font-family: 'Shippori Mincho', serif; color: var(--green); border-bottom: 2px solid var(--green); vertical-align: bottom; }
+  .price-table thead .en { margin: 0; font-size: 15px; font-weight: 500; }
+  .price-table tbody th { font-weight: 500; }
+  .price-table td { font-size: 17px; }
+  .sheet-note { margin: 24px 0 0; font-size: 15px; }
+
+  .arrange { background: var(--white); }
+  .arrange .split { grid-template-columns: 1fr 1.1fr; }
+  .big-price { font-family: 'Shippori Mincho', serif; font-size: 28px; font-weight: 700; color: var(--wood-dark); line-height: 1.5; }
+  .big-price .en, .grade h3 .en { font-size: 17px; font-weight: 500; letter-spacing: .02em; }
+  .thanks { padding-top: 1.1em; border-top: 1px solid rgba(139,94,60,.35); }
+
+  /* ordering */
+  .ordering { background: var(--green-soft); }
+  .ordering .note { font-size: 15px; color: #555b52; }
+  .mail {
+    display: block; width: fit-content; max-width: 100%; margin: 28px auto 0; padding: 13px 30px; background: var(--green); color: #fff; text-align: center;
+    text-decoration: none; border-radius: 3px; line-height: 1.6;
+  }
+  .mail:hover { background: var(--green-deep); }
+  a:focus-visible { outline: 3px solid #c99a5b; outline-offset: 3px; }
 
   /* gallery */
   .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; grid-auto-flow: dense; }
@@ -159,14 +199,20 @@
 
   @media (max-width: 760px) {
     section { padding: 58px 18px; }
-    .xmas-grid { grid-template-columns: 1fr; gap: 28px; }
-    .xmas-text h2 { text-align: center; }
-    .xmas-text { text-align: center; }
-    .order { text-align: left; }
+    .split, .arrange .split { grid-template-columns: 1fr; gap: 30px; }
+    .arrange .split > .photo { order: -1; }
+    .td-logo { width: 180px; margin: 0 0 20px; }
+    .sheet { padding: 38px 24px 32px; }
+    .grade { padding: 18px 8px; }
+    .grade h3 { font-size: 17px; letter-spacing: .04em; }
+    .grade p { font-size: 14px; }
+    .grade .yen { font-size: 22px; }
+    .price-table th, .price-table td { padding: 9px 4px; }
+    .price-table thead th { font-size: 14px; }
+    .price-table td { font-size: 16px; }
     .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
     .gallery-grid figure { padding: 6px 6px 4px; }
-    .gallery-grid .wide, .gallery-grid .m-wide { grid-column: span 2; }
-    .gallery-grid .m-wide img { aspect-ratio: 8 / 5; }
+    .gallery-grid .wide { grid-column: span 2; }
     .gallery-grid figcaption .en { display: block; margin: 0; }
     .intro br { display: none; }
   }
@@ -179,44 +225,97 @@
 </header>
 
 <section class="hero" aria-label="森下ファーム">
-  <div class="hero-bg"><img src="assets/farm/lilies-1.webp" width="750" height="1000" alt="ユリが並ぶ農園のハウス"></div>
+  <div class="hero-bg"><img src="assets/farm/hero-lilies.webp" width="1542" height="2048" alt="ハウスいっぱいに育つ、つぼみをつけたユリ"></div>
   <h1 style="margin:0"><img class="hero-logo" src="assets/farm/logo-long-white.webp" alt="森下ファーム Morishita Farm" width="760" height="255"></h1>
   <div class="hero-sub">千葉県富里市のユリ農園<span class="en" lang="en">A lily farm in Tomisato, Chiba</span></div>
-  <div class="hero-note">一般公開に向けて準備中</div>
+  <a class="hero-cta" href="#prices">2027年の価格表</a>
 </section>
 <div class="wood" aria-hidden="true"></div>
 
 <section class="intro">
   <div class="narrow">
     <img class="lily-mark" src="assets/farm/logo-circle-green.webp" alt="" width="46" height="46">
-    <p>富里の畑とハウスで、ユリを育てている農園です。<br>いま、みなさまをお迎えする準備を少しずつ進めています。
-      <span class="en" lang="en">We grow lilies in the fields and greenhouses of Tomisato.<br>Little by little, we are getting ready to welcome visitors.</span></p>
+    <p>黒い土と、古いハウスと、働き者のトラクター。<br>富里の森にかこまれて、ユリを育てています。
+      <span class="en" lang="en">Dark soil, old greenhouses and a hard-working tractor. <br>We grow lilies here, with the woods of Tomisato all around.</span></p>
   </div>
 </section>
 
-<section class="xmas" id="christmas">
-  <div class="wrap xmas-grid">
-    <div class="xmas-photos">
-      <img src="assets/farm/christmas-1.webp" width="828" height="1100" alt="ユリと松の小枝のクリスマスアレンジメント" loading="lazy">
-      <img src="assets/farm/christmas-2.webp" width="825" height="1100" alt="森下ファームの紙で包んだアレンジメント" loading="lazy">
-      <img src="assets/farm/christmas-3.webp" width="828" height="1100" alt="クリスマスの飾りと並んだアレンジメント" loading="lazy">
+<section class="lily" id="table-dance">
+  <div class="wrap split">
+    <div class="pair">
+      <div class="photo"><img src="assets/farm/table-dance-1.webp" width="900" height="1196" alt="木の台に飾った、満開のピンクのユリ" loading="lazy"></div>
+      <div class="photo"><img src="assets/farm/table-dance-2.webp" width="900" height="1196" alt="ピンクのユリの花のアップ" loading="lazy"></div>
     </div>
-    <div class="xmas-text">
-      <span class="tag">ご予約受付中</span>
-      <h2>クリスマスアレンジメント<span class="en" lang="en">Christmas arrangement</span></h2>
-      <p>長い茎のユリで、つぼみは全部で25〜26個。農園の松の小枝と、先端を金色に彩った枝を合わせ、グリーンの間に小さなサンタをしのばせました。つぼみが一輪ずつ開いていく様子をお楽しみください。クリスマスの贈り物に、学校やオフィス、ご自宅の玄関に飾るのもおすすめです。
-        <span class="en" lang="en">Long-stemmed lilies with 25 to 26 buds in all, pine sprigs from the farm, gold-tipped branches and a little Santa tucked into the greenery. Watch the lilies bloom one by one. A lovely Christmas gift, or display it in a vase at school, at the office or in your entryway.</span></p>
-      <div class="order">
-        <p class="price"><strong>1束 3,000円</strong>
-          <span class="en" lang="en">¥3,000 per bouquet</span></p>
-        <p>ご注文は、お受け取り希望日の1週間前までにお願いします。1週間以上前にご注文いただいた場合は、ユリの育ち具合をメールでお知らせします。お受け取りは<a href="https://www.bryanharper.tokyo">ブライアン英会話教室</a>で。
-          <span class="en" lang="en">Please order at least one week before your pickup date. If you order earlier than that, we'll email you updates on how your lilies are growing. Pickup is at Bryan's English School.</span></p>
-        <p class="note">ユリの生育は天候に左右されます。最高品質のユリだけをお届けするため、ご希望の日にご用意できない場合があります。その際はメールでご相談させてください。あらかじめご了承ください。
-          <span class="en" lang="en">Lilies grow with the weather, and we only sell lilies at their best, so sometimes they may not be ready on your chosen date. If that happens, we'll email you to arrange a new date. Thank you for understanding.</span></p>
-        <p class="how">ご注文はメールで：<a href="mailto:bryans.english@gmail.com?subject=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E3%83%A6%E3%83%AA%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88">bryans.english@gmail.com</a><br>受付は12月27日まで。お気軽にお問い合わせください。
-          <span class="en" lang="en">Order by email: bryans.english@gmail.com. Orders until December 27. Feel free to email and ask.</span></p>
+    <div>
+      <img class="td-logo" src="assets/farm/logo-tabledance.webp" width="560" height="560" alt="Tabledance Morishita Farm" loading="lazy">
+      <h2>テーブルダンス<span class="en" lang="en">Tabledance lilies</span></h2>
+      <p>花びらの縁に、ふわりと差すピンク。中心へ向かって白くほどける、大輪のユリです。
+        <span class="en" lang="en">A big, generous lily, blushing pink at the edges and melting to white at the heart.</span></p>
+      <p>つぼみのうちにお持ち帰りください。一輪、また一輪と開いて、気がつけばテーブルの主役になっています。
+        <span class="en" lang="en">Take them home in bud. They open one after another, and before you know it they own the table.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="sheet">
+    <h2>2027年 価格表<span class="en" lang="en">Tabledance prices, 2027</span></h2>
+    <div class="grades">
+      <div class="grade">
+        <h3>スタンダード<span class="en" lang="en">Standard</span></h3>
+        <p>1本につぼみ3個<span class="en" lang="en">3 buds per stem</span></p>
+        <p class="yen"><small>5本</small> 1,500円</p>
+      </div>
+      <div class="grade">
+        <h3>プレミアム<span class="en" lang="en">Premium</span></h3>
+        <p>1本につぼみ4〜5個<span class="en" lang="en">4 to 5 buds per stem</span></p>
+        <p class="yen"><small>5本</small> 2,000円</p>
       </div>
     </div>
+    <table class="price-table" aria-label="テーブルダンスの本数別価格">
+      <thead>
+        <tr><th scope="col">本数<span class="en" lang="en">Stems</span></th><th scope="col">スタンダード<span class="en" lang="en">Standard</span></th><th scope="col">プレミアム<span class="en" lang="en">Premium</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">5本</th><td>1,500円</td><td>2,000円</td></tr>
+        <tr><th scope="row">10本</th><td>3,000円</td><td>3,500円</td></tr>
+        <tr><th scope="row">15本</th><td>4,500円</td><td>5,000円</td></tr>
+        <tr><th scope="row">20本</th><td>6,000円</td><td>6,600円</td></tr>
+        <tr><th scope="row">25本</th><td>7,500円</td><td>8,250円</td></tr>
+        <tr><th scope="row">30本</th><td>9,000円</td><td>9,900円</td></tr>
+        <tr><th scope="row">35本</th><td>10,500円</td><td>11,550円</td></tr>
+        <tr><th scope="row">40本</th><td>12,000円</td><td>13,200円</td></tr>
+        <tr><th scope="row">45本</th><td>13,500円</td><td>14,850円</td></tr>
+        <tr><th scope="row">50本</th><td>15,000円</td><td>16,500円</td></tr>
+      </tbody>
+    </table>
+    <p class="sheet-note">販売は5本単位です。スタンダードは何本でも1本300円。プレミアムは10本以上のまとめ買いで、1本あたりがお得になります。
+      <span class="en" lang="en">Sold in fives. Standard is always ¥300 a stem. Premium costs less per stem when you buy 10 or more.</span></p>
+  </div>
+</section>
+
+<section class="arrange" id="arrangement">
+  <div class="wrap split">
+    <div>
+      <h2>季節のフラワーアレンジメント<span class="en" lang="en">Seasonal arrangement</span></h2>
+      <p>農園のユリに、その季節の枝や緑を合わせて束ねます。クラフト紙で包み、麻ひもをきゅっと結んだら、できあがり。
+        <span class="en" lang="en">Farm lilies gathered with the branches and greenery of the season, wrapped in brown paper and tied tight with twine.</span></p>
+      <p class="big-price">1束 3,000円<span class="en" lang="en">¥3,000 per bouquet</span></p>
+      <p class="thanks">2026年のクリスマスアレンジメントは、受付を終了しました。お迎えくださったみなさま、ありがとうございました。
+        <span class="en" lang="en">Our 2026 Christmas arrangements are finished for the year. Thank you to everyone who took one home.</span></p>
+    </div>
+    <div class="photo"><img src="assets/farm/arrangement-wrapped.webp" width="1200" height="904" alt="クラフト紙で包み、麻ひもで結んだ森下ファームの花束" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="ordering" id="order">
+  <div class="narrow">
+    <h2>ご注文<span class="en" lang="en">How to order</span></h2>
+    <p>お受け取り希望日の1週間前までに、種類と本数をメールでお知らせください。お受け取りは<a href="https://www.bryanharper.tokyo">ブライアン英会話教室</a>で。
+      <span class="en" lang="en">Email us the type and number of stems at least one week before your pickup date. Pickup is at Bryan's English School.</span></p>
+    <p class="note">ユリの生育は天候に左右されます。最高の状態でお渡しするため、ご希望の日にご用意できない場合は、メールでご相談させてください。
+      <span class="en" lang="en">Lilies keep their own calendar. We only sell them at their best, so if yours aren't ready on your date, we'll email you to arrange a new one.</span></p>
+    <a class="mail" href="mailto:bryans.english@gmail.com?subject=%E6%A3%AE%E4%B8%8B%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%94%E6%B3%A8%E6%96%87">メールで注文する<br>bryans.english@gmail.com</a>
   </div>
 </section>
 <div class="wood" aria-hidden="true"></div>
@@ -225,13 +324,25 @@
   <div class="wrap">
     <h2>農園の風景<span class="en" lang="en">Around the farm</span></h2>
     <div class="gallery-grid">
-      <figure><img src="assets/farm/lilies-3.webp" width="639" height="850" alt="出荷前のユリのつぼみ" loading="lazy"><figcaption>出荷を待つユリ<span class="en" lang="en">Lilies ready to go</span></figcaption></figure>
-      <figure><img src="assets/farm/lilies-2.webp" width="830" height="1100" alt="束ねる前のユリ" loading="lazy"><figcaption>収穫したユリ<span class="en" lang="en">Fresh from the greenhouse</span></figcaption></figure>
-      <figure><img src="assets/farm/flowers-1.webp" width="637" height="850" alt="色鮮やかなアスター" loading="lazy"><figcaption>季節の花<span class="en" lang="en">Seasonal flowers</span></figcaption></figure>
-      <figure class="wide"><img src="assets/farm/lilies-4.webp" width="850" height="640" alt="ハウスの中のトラクター" loading="lazy"><figcaption>ハウスの土づくり<span class="en" lang="en">Preparing the soil</span></figcaption></figure>
-      <figure><img src="assets/farm/flowers-3.webp" width="640" height="850" alt="黄色い小菊" loading="lazy"><figcaption>小菊<span class="en" lang="en">Spray chrysanthemums</span></figcaption></figure>
-      <figure class="m-wide"><img src="assets/farm/flowers-2.webp" width="640" height="850" alt="白い小菊" loading="lazy"><figcaption>白い小菊<span class="en" lang="en">White chrysanthemums</span></figcaption></figure>
-      <figure class="wide"><img src="assets/farm/lilies-5.webp" width="850" height="639" alt="耕したばかりのハウス" loading="lazy"><figcaption>次のユリのために<span class="en" lang="en">Ready for the next lilies</span></figcaption></figure>
+      <figure><img src="assets/farm/planted.webp" width="900" height="1198" alt="植えつけたばかりの畝が続くハウス" loading="lazy"><figcaption>植えつけの日<span class="en" lang="en">Planting day</span></figcaption></figure>
+      <figure><img src="assets/farm/lily-rows.webp" width="900" height="1200" alt="ハウスに並んで育つ若いユリ" loading="lazy"><figcaption>すくすくと<span class="en" lang="en">Coming along nicely</span></figcaption></figure>
+      <figure><img src="assets/farm/lily-shed.webp" width="900" height="1198" alt="出荷前のユリのつぼみ" loading="lazy"><figcaption>出荷を待つユリ<span class="en" lang="en">Lilies ready to go</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/tractor.webp" width="1200" height="904" alt="ハウスの中の赤いトラクター" loading="lazy"><figcaption>ハウスの働き者<span class="en" lang="en">The hardest worker here</span></figcaption></figure>
+      <figure><img src="assets/farm/frog.webp" width="900" height="1200" alt="ドアノブにとまるアマガエル" loading="lazy"><figcaption>小さな門番<span class="en" lang="en">The doorman</span></figcaption></figure>
+      <figure><img src="assets/farm/full-bloom.webp" width="900" height="1196" alt="木のテーブルに飾った満開のユリ" loading="lazy"><figcaption>満開<span class="en" lang="en">In full bloom</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/cat-nap.webp" width="1200" height="904" alt="配電盤の上で昼寝する三毛猫" loading="lazy"><figcaption>現場監督、休憩中<span class="en" lang="en">The foreman, on a break</span></figcaption></figure>
+      <figure><img src="assets/farm/seed-trays.webp" width="900" height="1196" alt="種をまいた育苗トレー" loading="lazy"><figcaption>種まき<span class="en" lang="en">Seeds, just sown</span></figcaption></figure>
+      <figure><img src="assets/farm/pumpkin.webp" width="900" height="1196" alt="畑に実ったオレンジ色のかぼちゃ" loading="lazy"><figcaption>畑のかぼちゃ<span class="en" lang="en">A pumpkin in the field</span></figcaption></figure>
+      <figure><img src="assets/farm/path.webp" width="900" height="1200" alt="緑にかこまれた小道" loading="lazy"><figcaption>農園の小道<span class="en" lang="en">The way through</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/greenhouse.webp" width="1200" height="904" alt="くもり空の下のビニールハウス" loading="lazy"><figcaption>くもり空のハウス<span class="en" lang="en">Under a heavy sky</span></figcaption></figure>
+      <figure><img src="assets/farm/tunnel.webp" width="900" height="1196" alt="アーチ形のハウスの中" loading="lazy"><figcaption>次の畝<span class="en" lang="en">Ready for the next row</span></figcaption></figure>
+      <figure><img src="assets/farm/barn.webp" width="900" height="1196" alt="古い納屋とトラクター" loading="lazy"><figcaption>納屋<span class="en" lang="en">The old barn</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/tiller.webp" width="1200" height="900" alt="畑を耕すトラクターの後ろ姿" loading="lazy"><figcaption>土を起こす<span class="en" lang="en">Turning the soil</span></figcaption></figure>
+      <figure class="wide"><img src="assets/farm/persimmon.webp" width="1200" height="902" alt="森のそばに実った柿" loading="lazy"><figcaption>森のそばの柿<span class="en" lang="en">Persimmons by the woods</span></figcaption></figure>
+      <figure><img src="assets/farm/orchard.webp" width="900" height="1200" alt="木もれ日の差す木立" loading="lazy"><figcaption>木もれ日<span class="en" lang="en">Light through the trees</span></figcaption></figure>
+      <figure><img src="assets/farm/mums-white.webp" width="900" height="1196" alt="白い小菊" loading="lazy"><figcaption>白い小菊<span class="en" lang="en">White chrysanthemums</span></figcaption></figure>
+      <figure><img src="assets/farm/mums-yellow.webp" width="900" height="1196" alt="黄色い小菊" loading="lazy"><figcaption>黄色い小菊<span class="en" lang="en">Yellow chrysanthemums</span></figcaption></figure>
+      <figure><img src="assets/farm/tying-tool.webp" width="900" height="1196" alt="使い込まれた緑色の誘引結束機" loading="lazy"><figcaption>長年の相棒<span class="en" lang="en">An old friend</span></figcaption></figure>
     </div>
   </div>
 </section>
