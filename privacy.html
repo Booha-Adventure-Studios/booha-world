@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="ブライアン英会話教室が、生徒さんとご家庭の情報をどのように取り扱うかをご説明します。How Bryan's English School handles information about students and families.">
+  <link rel="canonical" href="https://booha-adventure-studios.github.io/booha-world/privacy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Booha World">
+  <meta property="og:title" content="生徒さんとご家庭の情報について | How we handle student and family information">
+  <meta property="og:description" content="お預かりする情報、使う目的、見る人、保存する期間。What we keep, why, who sees it, and for how long.">
+  <meta property="og:url" content="https://booha-adventure-studios.github.io/booha-world/privacy.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="author" content="Bryan Harper">
+  <meta name="theme-color" content="#1d1714">
+  <title>生徒さんとご家庭の情報について | ブライアン英会話教室</title>
+  <link rel="icon" type="image/png" href="assets/img/booha-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bark: #1d1714;
+      --felt: #2a211c;
+      --yellow: #f5c542;
+      --chalk: #f1e7d4;
+      --dust: #a99b87;
+      --line: rgba(241, 231, 212, .12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      color: var(--chalk);
+      background:
+        radial-gradient(ellipse 60% 40% at 85% 0%, rgba(245, 197, 66, .10), transparent 70%),
+        var(--bark);
+      font: 400 17px/1.9 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', system-ui, sans-serif;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 6px; }
+
+    /* Language: one language shown at a time */
+    html[data-lang="ja"] .en, html[data-lang="en"] .ja { display: none !important; }
+
+    .wrap { width: min(960px, 100% - 40px); margin: 0 auto; }
+
+    /* ── Top bar ── */
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: .95rem; white-space: nowrap; min-width: 0; }
+    .brand img { width: 34px; height: 34px; }
+    .lang { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--felt); }
+    .lang button {
+      min-width: 76px; padding: 6px 14px; border: 0; border-radius: 999px; background: transparent;
+      color: var(--dust); font-family: inherit; font-weight: 700; font-size: .82rem; line-height: 1.2; cursor: pointer; white-space: nowrap;
+    }
+    .lang button[aria-pressed="true"] { background: var(--yellow); color: var(--bark); }
+
+    /* ── The page ── */
+    .intro { padding: 36px 0 40px; }
+    .intro h1 { margin: 0 0 18px; font-weight: 900; font-size: clamp(1.8rem, 5vw, 2.9rem); line-height: 1.35; text-wrap: balance; }
+    .intro p { max-width: 40em; margin: 0; }
+    .part { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 8px 36px; padding: 28px 0; border-top: 1px solid var(--line); }
+    .part h2 { margin: 0; color: var(--yellow); font-weight: 700; font-size: 1.15rem; line-height: 1.6; }
+    .part ul { margin: 0; padding-left: 1.3em; max-width: 40em; }
+    .part li { padding: 3px 0; overflow-wrap: anywhere; }
+    .part li::marker { color: var(--yellow); }
+    .part p { margin: 0 0 12px; max-width: 40em; }
+    .part p:last-child { margin-bottom: 0; }
+    .mail { color: var(--yellow); font-weight: 700; text-underline-offset: 4px; }
+    .date { color: var(--dust); font-size: .93rem; }
+
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; padding: 26px 0 40px; border-top: 1px solid var(--line); color: var(--dust); font-size: .88rem; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--yellow); }
+
+    @media (max-width: 720px) {
+      .intro { padding: 16px 0 32px; }
+      .part { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .wrap { width: calc(100% - 32px); }
+      .lang button { min-width: 0; padding: 6px 12px; }
+      .brand span { font-size: .82rem; }
+    }
+    @media print {
+      body { background: none; color: #000; }
+      .part h2, .mail, .date, footer { color: #000; }
+      .lang { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="https://booha-adventure-studios.github.io/booha-world/">
+        <img src="assets/img/booha-favicon.png" alt="" width="34" height="34">
+        <span><span class="ja">ブーハー・アドベンチャー</span><span class="en">Booha Adventure</span></span>
+      </a>
+      <div class="lang" role="group" aria-label="言語 / Language">
+        <button type="button" data-set-lang="ja" aria-pressed="true" lang="ja">日本語</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en">English</button>
+      </div>
+    </header>
+
+    <main>
+    <div class="ja" lang="ja">
+      <div class="intro">
+        <h1>生徒さんとご家庭の情報について</h1>
+        <p>ブライアン英会話教室（以下「当教室」）は、生徒さんとご家庭の情報を次のように取り扱います。レッスンを受けている方と、Booha AdventureのPINだけをご利用の方の両方が対象です。</p>
+      </div>
+
+      <section class="part">
+        <h2>お預かりする情報</h2>
+        <ul>
+          <li>生徒さんのお名前、クラス、PIN</li>
+          <li>ご登録いただいた保護者の方のお名前と連絡先メールアドレス</li>
+          <li>スクール受付（Ambrose）でいただいたご連絡（欠席とその理由、振替、面談、送迎、ご質問など）</li>
+          <li>Booha Adventureの学習記録（練習日、ゲームとDaily Checkの結果、集めたものなど）と、その控え</li>
+          <li>英語塾の授業での学習記録（入力した答えを含みます）</li>
+          <li>ログインの記録（日時、成功・失敗など）</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>使う目的</h2>
+        <ul>
+          <li>レッスンの準備と、生徒さんへの声かけ</li>
+          <li>ご連絡への対応と、確認メール・お知らせの送信</li>
+          <li>学習記録の保存と、端末を替えたときの引き継ぎ</li>
+          <li>毎週の学習レポート（メール、準備中）</li>
+          <li>不正な利用を防ぐため</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>見る人</h2>
+        <ul>
+          <li>学習記録とご連絡をまとめた専用ページは、代表のブライアンだけが開けます。</li>
+          <li>Ambroseでいただいたご連絡の内容は、代表のブライアンにもメールで届きます。</li>
+          <li>情報を販売したり、広告に使ったりすることはありません。</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>外部のサービス</h2>
+        <ul>
+          <li>当教室は、運営に必要な範囲で外部のサービスを利用しています。各社は、サービスの提供に必要な情報を取り扱います。
+            <ul>
+              <li>Wix：学習記録、ご連絡、連絡先の保存と、メールの送信</li>
+              <li>Google（Gmail）：当教室のメールの送受信と保存</li>
+            </ul>
+          </li>
+          <li>Booha AdventureとAmbroseのページはGitHub Pagesで公開しています。文字のフォントや一部の音声は、GoogleやCloudflareから読み込みます。その際、IPアドレスなどの通信情報が各社に送られます。</li>
+          <li>情報は、国外のサーバーで取り扱われる場合があります。</li>
+          <li>このほかに、ご本人や保護者の同意なく第三者に情報を提供することは、法令で認められた場合を除き、ありません。</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>保存する期間</h2>
+        <ul>
+          <li>学習記録は、在籍中またはアプリの利用契約期間中に保存します。</li>
+          <li>退会とアプリの利用終了の両方が済んだ日から、原則として6か月以内に、学習記録、英語塾の答え、Ambroseでいただいたご連絡、それに関するメールを削除します。</li>
+          <li>在籍中またはご利用中の方のAmbroseでのご連絡は、対応が終わってから原則として12か月で削除します。</li>
+          <li>法令で保存が必要な情報や、対応が終わっていないお問い合わせの情報は、必要な期間に限り保存します。</li>
+          <li>サービスの自動バックアップなどには、削除した後もしばらく情報が残る場合があります。</li>
+          <li>一部の記録は、お使いの端末にだけ保存されます（Talk Timeのニュースと練習日、授業外の英語塾の練習など）。端末に残った記録は、当教室からは削除できません。</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>ご確認・訂正・削除のご希望</h2>
+        <p><a class="mail" href="https://booha-adventure-studios.github.io/school-office/">Ambrose</a>の「先生に伝える」、または下記の連絡先からご連絡ください。ご本人または保護者の方であることを確認のうえ、対応します。</p>
+      </section>
+
+      <section class="part">
+        <h2>運営者・お問い合わせ</h2>
+        <div>
+          <p>ブライアン英会話教室　<span style="display:inline-block">代表　ブライアン・ハーパー</span><br>
+          〒286-0221　千葉県富里市七栄35-21<br>
+          電話：<a href="tel:+81476769896">0476-76-9896</a><br>
+          メール：<a class="mail" href="mailto:bryans.english@gmail.com">bryans.english@gmail.com</a></p>
+          <p class="date">制定日：2027年1月1日</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="en" lang="en">
+      <div class="intro">
+        <h1>How we handle student and family information</h1>
+        <p>This is how Bryan's English School ("the school") handles information about students and families. It covers both people who take lessons and people who only use a Booha Adventure PIN.</p>
+      </div>
+
+      <section class="part">
+        <h2>What we keep</h2>
+        <ul>
+          <li>The student's name, class and PIN</li>
+          <li>The parent or guardian's name and contact email, if registered</li>
+          <li>What you send through the school office, Ambrose (absences and their reasons, makeup lessons, meetings, pickup, questions)</li>
+          <li>Booha Adventure learning records (practice days, game and Daily Check results, collections), and recovery copies of them</li>
+          <li>English Juku class records, including typed answers</li>
+          <li>Login records (such as the time, and whether it worked)</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>Why</h2>
+        <ul>
+          <li>To prepare lessons and encourage students</li>
+          <li>To answer you, and to send confirmations and notices</li>
+          <li>To keep learning records, and carry them to a new device</li>
+          <li>For a weekly learning report by email (being prepared)</li>
+          <li>To prevent misuse</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>Who sees it</h2>
+        <ul>
+          <li>Only the owner, Bryan, can open the private page that brings together learning records and requests.</li>
+          <li>What you send through Ambrose also reaches Bryan by email.</li>
+          <li>We don't sell information or use it for advertising.</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>Outside services</h2>
+        <ul>
+          <li>The school uses outside services where it needs them to operate. They handle the information needed to provide their service.
+            <ul>
+              <li>Wix: stores learning records, requests and contact details, and sends email</li>
+              <li>Google (Gmail): sends, receives and stores the school's email</li>
+            </ul>
+          </li>
+          <li>The Booha Adventure and Ambrose are hosted on GitHub Pages. Fonts and some audio load from Google and Cloudflare. These companies receive connection details such as your IP address.</li>
+          <li>Information may be handled on servers outside Japan.</li>
+          <li>Otherwise, we don't give information to third parties without the student's or guardian's consent, except where the law allows it.</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>How long we keep it</h2>
+        <ul>
+          <li>Learning records are kept while a student is enrolled or has an active app subscription.</li>
+          <li>Once both lessons and app access have ended, we generally delete learning records, Juku answers, Ambrose requests and related emails within six months.</li>
+          <li>For current students and app users, we generally delete Ambrose requests 12 months after they are dealt with.</li>
+          <li>Information the law requires us to keep, or that we need for an unresolved matter, is kept only for as long as necessary.</li>
+          <li>Deleted information may remain for a time in places such as a service's automatic backups.</li>
+          <li>Some records stay only on your device, such as Talk Time news and practice days, and Juku practice outside class. The school can't delete what is left on your device.</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>To see, correct or delete your information</h2>
+        <p>Use "Ask Bryan" in <a class="mail" href="https://booha-adventure-studios.github.io/school-office/">Ambrose</a> or the contact details below. We'll first confirm that you are the student or guardian.</p>
+      </section>
+
+      <section class="part">
+        <h2>Operator and contact</h2>
+        <div>
+          <p>Bryan's English School, Bryan Harper (owner)<br>
+          35-21 Nanae, Tomisato, Chiba 286-0221, Japan<br>
+          Phone: <a href="tel:+81476769896">0476-76-9896</a><br>
+          Email: <a class="mail" href="mailto:bryans.english@gmail.com">bryans.english@gmail.com</a></p>
+          <p class="date">Effective: January 1, 2027</p>
+        </div>
+      </section>
+    </div>
+    </main>
+
+    <footer>
+      <span><span class="ja">ブライアン英会話教室（千葉県富里市）</span><span class="en">Bryan's English School, Tomisato, Chiba</span></span>
+      <nav aria-label="Links">
+        <a class="ja" href="how-to.html">はじめての方へ</a><a class="en" href="how-to.html?lang=en">Getting started</a>
+        <a href="https://booha-adventure-studios.github.io/booha-world/"><span class="ja">ブーハーワールド</span><span class="en">Booha World</span></a>
+        <a href="https://www.bryanharper.tokyo"><span class="ja">公式サイト</span><span class="en">School website</span></a>
+      </nav>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var TITLES = { ja: '生徒さんとご家庭の情報について | ブライアン英会話教室', en: "Student and family information | Bryan's English School" };
+      var buttons = document.querySelectorAll('[data-set-lang]');
+
+      function setLang(lang, updateUrl) {
+        if (lang !== 'en') lang = 'ja';
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        document.title = TITLES[lang];
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
+        if (updateUrl && window.history && history.replaceState) {
+          var url = new URL(window.location.href);
+          if (lang === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+          history.replaceState(null, '', url.toString());
+        }
+      }
+
+      // Japanese unless the link itself asks for English (?lang=en). No choice is remembered.
+      var params = new URLSearchParams(window.location.search);
+      setLang(params.get('lang') === 'en' ? 'en' : 'ja', false);
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); });
+      });
+    })();
+  </script>
+</body>
+</html>

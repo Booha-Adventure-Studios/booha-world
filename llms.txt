@@ -28,6 +28,7 @@ Key facts:
 - [Classes, tuition and learning system](https://booha-adventure-studios.github.io/booha-world/school.html): Output Class, Juku Class, private lessons, schedule and fees
 - [Curricula](https://booha-adventure-studios.github.io/booha-world/curricula.html): the three curriculum tracks and how each class uses them
 - [Parent guide](https://booha-adventure-studios.github.io/booha-world/how-to.html): installing the app and the weekly routine
+- [Privacy](https://booha-adventure-studios.github.io/booha-world/privacy.html): what student and family information the school keeps, why, who sees it and for how long; add ?lang=en for English
 - [Bryan's English School (main site)](https://www.bryanharper.tokyo): the school's official website
 
 ## Other projects

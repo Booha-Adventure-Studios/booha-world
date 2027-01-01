@@ -28,6 +28,7 @@ The student-facing Booha Adventure app is maintained in a separate repository:
 | `about-booha-adventure.html` | Fact sheet: what Booha Adventure is, in plain Japanese and English, for families, search engines and AI assistants |
 | `tour.html` | Guided tour of the app built from real screens: the weekly rhythm (Daily Check, Blitz, then the Maze), the worlds, Karasuki Cards, oddities, talking medals, the seven profiles, and the Juku Class. Japanese by default, with an English toggle (`?lang=en` opens it in English) |
 | `how-to.html` | Parent installation and usage guide, shared by direct link or QR code; intentionally not in public navigation |
+| `privacy.html` | How the school handles student and family information, in Japanese and English (`?lang=en`). Update it whenever what is stored, who sees it, or how long it is kept changes |
 | `school.html` | Output Class and Juku Class formats, lesson pricing, and learning system |
 | `curricula.html` | Three curriculum tracks with interactive design |
 | `cards.html` | Booha Cards: the physical card game series (Decks 1 and 2 available now) |
